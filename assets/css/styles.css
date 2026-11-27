@@ -287,6 +287,17 @@ details .src { font-size: .82rem; color: var(--muted); }
 .foot p { margin: 0 0 .25rem; }
 .foot strong { color: var(--navy); }
 
+/* Guías y tutoriales: ficha reutilizable */
+.tut { background: var(--white); border: 1px solid var(--line); border-radius: var(--radius); padding: 1.25rem 1.35rem; margin: 0 0 1.5rem; scroll-margin-top: 1rem; }
+.tut__head { margin-bottom: .9rem; }
+.tut__head h2 { margin: .15rem 0 .35rem; font-size: 1.35rem; color: var(--navy); }
+.tut__head p { margin: 0; color: var(--muted); max-width: 70ch; }
+.tut__media { position: relative; width: 100%; aspect-ratio: 16 / 9; background: #0F1A2E; border-radius: var(--radius); overflow: hidden; }
+.tut__media video { display: block; width: 100%; height: 100%; object-fit: contain; background: #0F1A2E; }
+.tut__meta { display: flex; flex-wrap: wrap; gap: .35rem 1.2rem; margin: .75rem 0 0; font-size: .85rem; color: var(--muted); }
+.tut .btn-row { margin-top: .9rem; }
+@media (max-width: 640px) { .tut { padding: 1rem .9rem; } .tut__head h2 { font-size: 1.15rem; } }
+
 /* Clasificación por importancia (Prioridad 1 · tarjetas) */
 .crit { --crit: #8C1C2E; --crit-soft: #F7ECEE; background: var(--white); border: 1px solid var(--line); border-radius: var(--radius); padding: 1.25rem 1.35rem 1rem; margin: 0 0 1.5rem; color: var(--navy); }
 .crit__head { display: flex; align-items: center; gap: .9rem; margin-bottom: 1.1rem; }
