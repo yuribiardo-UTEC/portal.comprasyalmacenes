@@ -1,0 +1,274 @@
+WEBVTT
+
+00:00.600 --> 00:04.631
+Minicurso: creación y aceptación de hojas
+de entrada de servicios en SAP.
+
+00:04.671 --> 00:07.419
+Vas a ver cómo registrar un servicio ya
+realizado,
+
+00:07.459 --> 00:11.260
+aceptarlo y preparar los datos para que el
+proveedor facture.
+
+00:12.560 --> 00:15.312
+El recorrido tiene diez pasos: abrir la
+aplicación,
+
+00:15.352 --> 00:18.925
+elegir pedido y posición, crear la hoja,
+completar el texto breve,
+
+00:18.965 --> 00:22.867
+seleccionar y adoptar el servicio, cargar
+la cantidad, revisar importes,
+
+00:22.907 --> 00:27.577
+aceptar y grabar, comprobar la aceptación
+y comunicar los datos para facturar.
+
+00:31.360 --> 00:34.938
+Antes de empezar, tené a mano el número de
+pedido y la posición,
+
+00:34.978 --> 00:37.370
+los números SIM de los vehículos
+atendidos,
+
+00:37.410 --> 00:40.253
+la fecha del servicio y el importe que
+corresponde.
+
+00:40.293 --> 00:44.029
+Confirmá también que el servicio esté
+realizado y conforme.
+
+00:45.320 --> 00:47.756
+Paso 1. Desde la página de inicio de SAP,
+
+00:47.796 --> 00:50.836
+abrí la aplicación de entrada de hojas de
+servicio.
+
+00:50.876 --> 00:53.934
+La imagen es una recreación de esa
+pantalla.
+
+00:55.240 --> 00:59.228
+Paso 2. Se abre la ventana «Seleccionar
+pedido/hoja de entrada».
+
+00:59.268 --> 01:01.871
+Ingresá el número de pedido y la posición.
+
+01:01.911 --> 01:05.836
+Revisá que sean los correctos antes de
+pulsar Continuar.
+
+01:07.120 --> 01:10.966
+Dejá vacío el campo «Hoja de entrada»,
+porque vas a crear una hoja nueva.
+
+01:11.006 --> 01:12.683
+Después pulsá Continuar.
+
+01:13.000 --> 01:17.099
+Paso 3. SAP muestra la entrada de
+actividad para ese pedido.
+
+01:17.139 --> 01:20.887
+Comprobá en «Para pedido» que el número y
+la posición coincidan.
+
+01:22.200 --> 01:25.816
+Pulsá «Crear hoja de entrada de servicio»,
+en la barra superior.
+
+01:27.120 --> 01:31.032
+SAP asigna un número a la hoja nueva y la
+abre en modo «añadir».
+
+01:31.072 --> 01:34.065
+En este ejemplo, la hoja es la 1000284172.
+
+01:35.360 --> 01:38.931
+Fijate que el indicador dice «Sin acept.»,
+con un punto rojo.
+
+01:38.971 --> 01:42.212
+Es lo esperado: la hoja todavía no fue
+aceptada.
+
+01:43.520 --> 01:45.601
+Paso 4. Hacé clic en «Texto breve».
+
+01:45.641 --> 01:49.600
+Ahí se registran los SIM de los vehículos
+y la fecha del servicio.
+
+01:49.640 --> 01:54.766
+La descripción del servicio no va en este
+campo: viene en la línea del pedido.
+
+01:56.080 --> 02:02.030
+En el ejemplo quedó «Sim 2695, 2780 y 2835
+25/11/26».
+
+02:02.070 --> 02:08.122
+Revisá que los SIM y la fecha estén bien
+escritos.
+
+02:09.440 --> 02:14.978
+Paso 5. Pulsá el botón «Selec.serv.»,
+debajo de la tabla de líneas.
+
+02:15.018 --> 02:18.332
+Su ayuda dice «Selección servicio».
+
+02:19.640 --> 02:21.768
+Se abre la ventana «Selección de
+servicio»,
+
+02:21.808 --> 02:24.022
+encima de la hoja que estás creando.
+
+02:25.320 --> 02:28.830
+En la ventana «Selección de servicio»,
+elegí la opción «De pedido».
+
+02:28.870 --> 02:32.555
+Revisá que el pedido y la posición sean
+los mismos de la hoja.
+
+02:33.840 --> 02:35.297
+Pulsá Continuar.
+
+02:37.360 --> 02:42.008
+En la pantalla siguiente, marcá la línea
+del servicio y pulsá «Servicios».
+
+02:42.048 --> 02:45.239
+La ayuda del botón indica «Adoptar
+servicios (F9)».
+
+02:45.279 --> 02:47.710
+Así la línea del pedido pasa a la hoja.
+
+02:47.750 --> 02:50.684
+La imagen es un esquema de esa pantalla.
+
+02:51.000 --> 02:55.114
+Paso 6. Cargá la cantidad. La cantidad se
+ingresa
+
+02:55.154 --> 02:58.397
+según la unidad y el precio de la línea
+del pedido.
+
+02:58.437 --> 03:01.358
+En este ejemplo, que es otra hoja ya
+aceptada,
+
+03:01.398 --> 03:04.061
+la unidad es US y el precio bruto es 1,00;
+
+03:04.101 --> 03:07.602
+por eso la cantidad coincide con el
+importe: 48.000,00.
+
+03:07.642 --> 03:11.904
+Con otro pedido, la unidad y el precio
+pueden ser distintos.
+
+03:13.200 --> 03:16.820
+Paso 7. Revisá los importes en la pestaña
+«Val.».
+
+03:16.860 --> 03:23.019
+«Valor total» muestra el importe sin IVA;
+«Val.net.c/IVA sop.», el importe con IVA.
+
+03:23.059 --> 03:26.082
+En el ejemplo: 48.000,00 y 58.560,00 UYU.
+
+03:26.122 --> 03:29.958
+Son importes de ejemplo, no una regla
+general.
+
+03:31.240 --> 03:35.519
+Paso 8. Primero pulsá Aceptar: el
+indicador de la hoja pasa a amarillo.
+
+03:35.559 --> 03:36.797
+Después pulsá Grabar:
+
+03:36.837 --> 03:41.664
+el indicador queda en verde y SAP informa
+el número del documento de aceptación,
+
+03:41.704 --> 03:42.942
+que empieza con 5000.
+
+03:42.982 --> 03:45.876
+Antes de aceptar, revisá todos los datos.
+
+03:49.680 --> 03:51.705
+Paso 9. Comprobá la aceptación.
+
+03:51.745 --> 03:55.501
+Abajo aparece el mensaje «Hoja entrada
+servicios grabada,
+
+03:55.541 --> 03:59.071
+documento aceptación 5000306112
+contabilizado».
+
+04:00.360 --> 04:03.124
+Arriba, el indicador pasa a «aceptada/o»,
+en verde.
+
+04:03.164 --> 04:07.688
+En el árbol de la izquierda, la hoja
+también aparece con un cuadrado verde.
+
+04:08.000 --> 04:11.487
+No confundas los dos números.
+
+04:11.527 --> 04:13.926
+Hoja de entrada: 1000284169.
+
+04:13.966 --> 04:17.063
+Documento de aceptación: 5000306112.
+
+04:17.103 --> 04:22.905
+Este ejemplo es otra hoja, no la
+1000284172 que creamos antes.
+
+04:24.200 --> 04:27.913
+Paso 10. Comunicá al proveedor los datos
+para facturar:
+
+04:27.953 --> 04:30.575
+SIM, pedido, número de hoja de entrada,
+
+04:30.615 --> 04:35.928
+documento de aceptación, fecha e importe,
+aclarando si es con o sin IVA.
+
+04:37.240 --> 04:39.724
+Antes de grabar, revisá pedido y posición,
+
+04:39.764 --> 04:42.670
+texto breve, línea adoptada, cantidad e
+importes.
+
+04:42.710 --> 04:43.271
+Y recordá:
+
+04:43.311 --> 04:47.478
+la hoja de entrada y el documento de
+aceptación son números distintos.
+
+04:47.518 --> 04:48.000
+Fin del minicurso.

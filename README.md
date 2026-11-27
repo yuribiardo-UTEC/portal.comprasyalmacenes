@@ -14,6 +14,7 @@ El portal tiene carácter informativo y operativo. Ante diferencias, prevalecen 
 | `documentos.html` | Modelos Word, procedimientos PDF y Protocolo |
 | `servicios.html` | Acceso al Dashboard de Cuentas Corrientes (Google Sheets) |
 | `planificacion.html` | Planificación anual de adquisiciones 2027 (en preparación) |
+| `guias.html` | Guías y tutoriales (video + PDF por procedimiento) |
 | `seguimiento.html` | Seguimiento general de solicitudes y compras (enlace al Registro SP en Google Sheets) |
 | `como-empezar.html`, `preguntas.html` | Ayuda: cómo empezar una solicitud, preguntas frecuentes y contacto |
 | `assets/css/styles.css` | Estilos |
@@ -32,3 +33,10 @@ Todos los enlaces son relativos. El sitio funciona abriendo `index.html` en la c
 - **Cambiar el enlace del Dashboard:** en `servicios.html`, buscar `docs.google.com`.
 - **Buscador:** lista `SEARCH_INDEX` en `assets/js/app.js`.
 - **Menú:** está repetido en cada página HTML; si se cambia, hay que cambiarlo en todas.
+
+## Agregar un tutorial
+
+1. Crear la carpeta `documentos/tutoriales/<id>/` (id corto, sin espacios ni tildes; por ejemplo `alta-pedido-sap`) y poner ahí `<id>.mp4` (H.264 + AAC, menos de 50 MB), `<id>.pdf`, `portada.jpg` y, si hay, `<id>.vtt` con los subtítulos.
+2. En `guias.html`, copiar la ficha `<article class="tut" ...>…</article>` y cambiar id, tema, título, descripción, rutas, duración y tamaño del PDF (la plantilla está comentada en la página).
+3. Agregar una entrada en `SEARCH_INDEX` de `assets/js/app.js` con `u: "guias.html#<id>"`.
+4. Antes de publicar: comprobar que el video se reproduzca y el PDF abra, y que no se vean nombres, correos, usuarios ni otros datos internos. El enlace directo queda como `guias.html#<id>`.
