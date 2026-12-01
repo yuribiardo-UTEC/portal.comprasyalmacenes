@@ -78,7 +78,7 @@ const SEARCH_INDEX = [
   function norm(s) { return s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, ""); }
   function render(q) {
     list.innerHTML = "";
-    if (q.length < 2) { list.hidden = true; input.setAttribute("aria-expanded", "false"); return; }
+    if (q.length < 2) { list.hidden = true; return; }
     var words = norm(q).split(/\s+/).filter(Boolean);
     var hits = SEARCH_INDEX.filter(function (it) {
       var hay = norm(it.t + " " + it.p + " " + it.k);
@@ -99,7 +99,7 @@ const SEARCH_INDEX = [
       a.appendChild(t); a.appendChild(p); li.appendChild(a); list.appendChild(li);
     });
     list.hidden = false;
-    input.setAttribute("aria-expanded", "true");
+
   }
   input.addEventListener("input", function () { render(input.value.trim()); });
   input.addEventListener("keydown", function (e) {

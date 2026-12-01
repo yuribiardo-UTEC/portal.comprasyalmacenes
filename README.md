@@ -1,8 +1,10 @@
 # Portal Operativo de Compras · Versión 2
 
-Portal interno de la Gerencia de Suministros y Contrataciones (Compras Mantenimiento, División Limpieza y Gestión de Residuos, Intendencia de Montevideo) para orientar solicitudes, consultar procedimientos, descargar modelos y acceder al consumo de servicios.
+Portal de uso interno de la Gerencia de Suministros y Contrataciones (Compras Mantenimiento, División Limpieza y Gestión de Residuos, Intendencia de Montevideo) para orientar solicitudes, consultar procedimientos, descargar modelos y acceder al consumo de servicios.
 
 El portal tiene carácter informativo y operativo. Ante diferencias, prevalecen la normativa vigente, los procedimientos aprobados y las actuaciones administrativas. SAP es el registro oficial.
+
+> **Acceso público.** GitHub Pages no tiene control de acceso: cualquiera con el enlace puede ver el sitio y descargar sus archivos, y todo lo que se sube queda en el historial del repositorio. Publicar solo información apta para el público. Las planillas de Google Sheets enlazadas sí están restringidas por sus permisos de Drive.
 
 ## Estructura
 
@@ -45,5 +47,5 @@ Todos los enlaces son relativos. El sitio funciona abriendo `index.html` en la c
 ## Previsión de combustibles
 
 - Página: `prevision-combustibles.html`. Archivos y README propio en `documentos/procedimientos/prevision-combustibles/`.
-- La lista de verificación guarda solo el estado de las casillas en el navegador (`localStorage`, clave `pc-checklist-v1`); el código está en `assets/js/prevision.js`.
+- La lista de verificación guarda solo el estado de las casillas en el navegador, separado por ejercicio (`localStorage`, claves `pc-checklist-AAAA` y `pc-checklist-year`); el código está en `assets/js/prevision.js`.
 - No subir planillas con datos reales de un ejercicio ni la versión interna de la guía: el repositorio es público y lo subido queda en el historial.
