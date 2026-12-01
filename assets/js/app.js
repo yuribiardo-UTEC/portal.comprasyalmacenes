@@ -28,6 +28,7 @@ const SEARCH_INDEX = [
   { t: "Causales del art. 33, lit. D", p: "PR-04", u: "pr-04.html#causales", k: "causal numeral 7 desarme 3 exclusividad 10 urgencia 2 desierto 12 escasez" },
   { t: "Creación y aceptación de hojas de entrada de servicios en SAP", p: "Guías y tutoriales", u: "guias.html#hoja-entrada-servicios-sap", k: "tutorial video guia pdf hoja de entrada servicios sap aceptacion facturacion facturar" },
   { t: "Guías y tutoriales", p: "Guías y tutoriales", u: "guias.html", k: "guias tutoriales videos instructivos capacitacion" },
+  { t: "Previsión de combustibles", p: "Previsión de combustibles", u: "prevision-combustibles.html", k: "prevision combustibles combustible gasoil nafta vales conve contrato marco anual flujograma plantilla control memoria checklist lista verificacion" },
   { t: "Modelos y documentos", p: "Modelos y documentos", u: "documentos.html", k: "modelos documentos word descargar plantillas pdf" },
   { t: "Anexo de artículos (requisitos y especificaciones técnicas)", p: "Modelos y documentos", u: "documentos.html#modelos", k: "anexo articulos ret requisitos especificaciones tecnicas repuestos bienes word" },
   { t: "Anexo de servicios (requisitos y especificaciones técnicas)", p: "Modelos y documentos", u: "documentos.html#modelos", k: "anexo servicios ret requisitos especificaciones tecnicas word" },
