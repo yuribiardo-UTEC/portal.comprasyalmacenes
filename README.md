@@ -14,6 +14,7 @@ El portal tiene carácter informativo y operativo. Ante diferencias, prevalecen 
 | `documentos.html` | Modelos Word, procedimientos PDF y Protocolo |
 | `servicios.html` | Acceso al Dashboard de Cuentas Corrientes (Google Sheets) |
 | `planificacion.html` | Planificación anual de adquisiciones 2027 (en preparación) |
+| `prevision-combustibles.html` | Previsión de combustibles: procedimiento anual, flujograma, plantilla, memoria operativa y lista de verificación. Archivos en `documentos/procedimientos/prevision-combustibles/` (ver su README) |
 | `guias.html` | Guías y tutoriales (video + PDF por procedimiento) |
 | `seguimiento.html` | Seguimiento general de solicitudes y compras (enlace al Registro SP en Google Sheets) |
 | `como-empezar.html`, `preguntas.html` | Ayuda: cómo empezar una solicitud, preguntas frecuentes y contacto |
@@ -40,3 +41,9 @@ Todos los enlaces son relativos. El sitio funciona abriendo `index.html` en la c
 2. En `guias.html`, copiar la ficha `<article class="tut" ...>…</article>` y cambiar id, tema, título, descripción, rutas, duración y tamaño del PDF (la plantilla está comentada en la página).
 3. Agregar una entrada en `SEARCH_INDEX` de `assets/js/app.js` con `u: "guias.html#<id>"`.
 4. Antes de publicar: comprobar que el video se reproduzca y el PDF abra, y que no se vean nombres, correos, usuarios ni otros datos internos. El enlace directo queda como `guias.html#<id>`.
+
+## Previsión de combustibles
+
+- Página: `prevision-combustibles.html`. Archivos y README propio en `documentos/procedimientos/prevision-combustibles/`.
+- La lista de verificación guarda solo el estado de las casillas en el navegador (`localStorage`, clave `pc-checklist-v1`); el código está en `assets/js/prevision.js`.
+- No subir planillas con datos reales de un ejercicio ni la versión interna de la guía: el repositorio es público y lo subido queda en el historial.
