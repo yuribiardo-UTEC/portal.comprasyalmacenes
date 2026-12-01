@@ -1,5 +1,9 @@
 # Historial de versiones
 
+## V4.0 · actualización del 1 de diciembre de 2026
+
+- Planificación anual de adquisiciones 2027: sección «Plan borrador y cronograma» con el Plan de Adquisiciones 2027 · Mantenimiento de Flota (Word) y el Cronograma tentativo de centralizadas planificadas 2027 (PDF), en `documentos/planificacion-2027/`. Versiones para el portal: sin el monto de la base 2026, sin la cantidad estimada de pastillas de freno y sin la mención a licencias.
+
 ## V4.0 — 1 de diciembre de 2026
 
 Reorganización de la arquitectura de información, la presentación y la navegación. Principio: menos información a primera vista, toda la información disponible cuando se necesita.

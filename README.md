@@ -49,6 +49,7 @@ Cada archivo existe una sola vez; las páginas enlazan al mismo archivo en lugar
 | `assets/img/` | Logotipo y flujogramas (tomados de los PDF de los procedimientos) |
 | `documentos/procedimientos/` | PDF de PR-01 a PR-04, Protocolo y carpeta `prevision-combustibles/` (con README propio) |
 | `documentos/modelos/` | Modelos Word y Excel editables |
+| `documentos/planificacion-2027/` | Plan borrador y cronograma tentativo de la planificación 2027 (versiones para el portal, sin montos ni cantidades) |
 | `documentos/tutoriales/` | Un subdirectorio por tutorial (video, PDF, subtítulos, portada) |
 | `CHANGELOG.md` | Historial de versiones |
 | `.nojekyll` | Indica a GitHub Pages que publique los archivos tal cual |
