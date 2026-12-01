@@ -1,5 +1,5 @@
 /* =========================================================
-   Portal Operativo de Compras · V3 · app.js
+   Portal de Compras y Almacenes · V4.0 · app.js
    JavaScript sin dependencias. El sitio se puede leer y
    navegar sin JavaScript; este archivo agrega el menú móvil
    y el buscador.
@@ -7,7 +7,7 @@
 
 /* EDITAR AQUÍ: datos generales que se muestran en todas las páginas */
 const CONFIG = {
-  version: "V3",
+  version: "V4.0",
   correo: "comprasyalmacenes.suministros@imm.gub.uy"
 };
 
@@ -38,7 +38,17 @@ const SEARCH_INDEX = [
   { t: "Servicios contratados: Dashboard de Cuentas Corrientes", p: "Servicios contratados", u: "servicios.html", k: "dashboard cuentas corrientes google sheets planilla consumo saldo servicios" },
   { t: "Seguimientos de Compras Mantenimiento", p: "Seguimiento de Compras de Artículos", u: "seguimiento.html", k: "seguimiento estado solicitudes compras SP solicitud de pedido retenida grabada adjudicada tablero etapa inicio en proceso finalizada flujo mapa de calor registro planilla google sheets" },
   { t: "Cómo empezar una solicitud", p: "Cómo empezar", u: "como-empezar.html", k: "iniciar empezar solicitud necesidad justificacion cantidades plazo prioridad documentacion tecnica" },
-  { t: "Preguntas frecuentes y contacto", p: "Preguntas frecuentes", u: "preguntas.html", k: "preguntas frecuentes dudas contacto correo consulta" }
+  { t: "Preguntas frecuentes y contacto", p: "Preguntas frecuentes", u: "preguntas.html", k: "preguntas frecuentes dudas contacto correo consulta" },
+  { t: "Previsión de combustibles: procedimiento paso a paso", p: "Previsión de combustibles", u: "prevision-combustibles.html#procedimiento", k: "procedimiento pasos solicitud prevision consolidacion elevacion plazo" },
+  { t: "Previsión de combustibles: flujograma", p: "Previsión de combustibles", u: "prevision-combustibles.html#flujograma", k: "flujograma diagrama flujo combustibles" },
+  { t: "Previsión de combustibles: lista de verificación por ejercicio", p: "Previsión de combustibles", u: "prevision-combustibles.html#checklist-sec", k: "lista verificacion checklist control ejercicio imprimir" },
+  { t: "Previsión de combustibles: plantilla de control (Excel)", p: "Previsión de combustibles", u: "prevision-combustibles.html#herramientas", k: "plantilla excel control herramientas xlsx" },
+  { t: "Previsión de combustibles: nuevo ejercicio, cronograma y modelos de comunicación", p: "Previsión de combustibles", u: "prevision-combustibles.html#nuevo", k: "nuevo ejercicio cronograma modelo correo recordatorio actuacion elevacion" },
+  { t: "Previsión de combustibles: memoria y lecciones aprendidas", p: "Previsión de combustibles", u: "prevision-combustibles.html#memoria", k: "memoria 2027 antecedentes lecciones aprendidas historico" },
+  { t: "Previsión de combustibles: descargas y kit", p: "Previsión de combustibles", u: "prevision-combustibles.html#descargas", k: "descargas kit zip guia pdf" },
+  { t: "Tablero de compras V7 (Google Sheets)", p: "Seguimiento de Compras de Artículos", u: "seguimiento.html", k: "tablero v7 registro sp solped zas estado" },
+  { t: "Artículos críticos: lubricantes, urea, baterías, filtros, neumáticos", p: "Seguimiento de Compras de Artículos", u: "seguimiento.html", k: "criticos prioridad lubricantes aceites hidraulicos urea baterias filtros neumaticos" },
+  { t: "Servicios críticos: recauchutaje de neumáticos e ITV", p: "Servicios contratados", u: "servicios.html", k: "criticos prioridad recauchutaje neumaticos itv inspeccion tecnica" }
 ];
 
 (function () {
@@ -69,55 +79,55 @@ const SEARCH_INDEX = [
     });
   }
 
-  /* Buscador */
-  var input = document.getElementById("search-input");
-  var list = document.getElementById("search-results");
-  var form = document.getElementById("search-form");
-  if (!input || !list) { return; }
-  if (form) { form.hidden = false; }
+  /* Buscador: funciona en cada formulario .search de la página
+     (menú lateral y, en Inicio, el buscador principal) */
   function norm(s) { return s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, ""); }
-  function render(q) {
-    list.innerHTML = "";
-    if (q.length < 2) { list.hidden = true; return; }
-    var words = norm(q).split(/\s+/).filter(Boolean);
-    var hits = SEARCH_INDEX.filter(function (it) {
-      var hay = norm(it.t + " " + it.p + " " + it.k);
-      return words.every(function (w) { return hay.indexOf(w) !== -1; });
-    }).slice(0, 8);
-    if (!hits.length) {
-      var li = document.createElement("li");
-      li.className = "r-empty";
-      li.textContent = "Sin resultados. Probá con otra palabra o escribí a Compras.";
-      list.appendChild(li);
+  function setup(form) {
+    var input = form.querySelector("input[type=search]");
+    var list = form.querySelector(".search-results");
+    if (!input || !list) { return; }
+    form.hidden = false;
+    function render(q) {
+      list.innerHTML = "";
+      if (q.length < 2) { list.hidden = true; return; }
+      var words = norm(q).split(/\s+/).filter(Boolean);
+      var hits = SEARCH_INDEX.filter(function (it) {
+        var hay = norm(it.t + " " + it.p + " " + it.k);
+        return words.every(function (w) { return hay.indexOf(w) !== -1; });
+      }).slice(0, 8);
+      if (!hits.length) {
+        var li = document.createElement("li");
+        li.className = "r-empty";
+        li.textContent = "Sin resultados. Probá con otra palabra o escribí a Compras.";
+        list.appendChild(li);
+      }
+      hits.forEach(function (it) {
+        var li = document.createElement("li");
+        var a = document.createElement("a");
+        a.href = it.u;
+        var t = document.createElement("span"); t.className = "r-t"; t.textContent = it.t;
+        var p = document.createElement("span"); p.className = "r-p"; p.textContent = it.p;
+        a.appendChild(t); a.appendChild(p); li.appendChild(a); list.appendChild(li);
+      });
+      list.hidden = false;
     }
-    hits.forEach(function (it) {
-      var li = document.createElement("li");
-      var a = document.createElement("a");
-      a.href = it.u;
-      var t = document.createElement("span"); t.className = "r-t"; t.textContent = it.t;
-      var p = document.createElement("span"); p.className = "r-p"; p.textContent = it.p;
-      a.appendChild(t); a.appendChild(p); li.appendChild(a); list.appendChild(li);
+    input.addEventListener("input", function () { render(input.value.trim()); });
+    input.addEventListener("keydown", function (e) {
+      if (e.key === "ArrowDown") { var f = list.querySelector("a"); if (f) { e.preventDefault(); f.focus(); } }
+      if (e.key === "Escape") { input.value = ""; render(""); }
     });
-    list.hidden = false;
-
-  }
-  input.addEventListener("input", function () { render(input.value.trim()); });
-  input.addEventListener("keydown", function (e) {
-    if (e.key === "ArrowDown") { var f = list.querySelector("a"); if (f) { e.preventDefault(); f.focus(); } }
-    if (e.key === "Escape") { input.value = ""; render(""); }
-  });
-  list.addEventListener("keydown", function (e) {
-    var links = Array.prototype.slice.call(list.querySelectorAll("a"));
-    var i = links.indexOf(document.activeElement);
-    if (e.key === "ArrowDown" && i < links.length - 1) { e.preventDefault(); links[i + 1].focus(); }
-    if (e.key === "ArrowUp") { e.preventDefault(); if (i > 0) { links[i - 1].focus(); } else { input.focus(); } }
-    if (e.key === "Escape") { input.focus(); input.value = ""; render(""); }
-  });
-  if (form) {
+    list.addEventListener("keydown", function (e) {
+      var links = Array.prototype.slice.call(list.querySelectorAll("a"));
+      var i = links.indexOf(document.activeElement);
+      if (e.key === "ArrowDown" && i < links.length - 1) { e.preventDefault(); links[i + 1].focus(); }
+      if (e.key === "ArrowUp") { e.preventDefault(); if (i > 0) { links[i - 1].focus(); } else { input.focus(); } }
+      if (e.key === "Escape") { input.focus(); input.value = ""; render(""); }
+    });
     form.addEventListener("submit", function (e) {
       e.preventDefault();
       var f = list.querySelector("a");
       if (f) { window.location.href = f.getAttribute("href"); }
     });
   }
+  Array.prototype.forEach.call(document.querySelectorAll("form.search"), setup);
 })();
