@@ -1,0 +1,21 @@
+Asunto: Previsión de consumo de combustible · ejercicio [AAAA]
+
+Estimados/as:
+
+A solicitud de CONVE (Servicio de Gestión de Flota), la División Limpieza y Gestión de Residuos debe remitir la previsión de consumo de combustible para el ejercicio [AAAA].
+
+Les pedimos completar las filas de su unidad en la planilla oficial adjunta, indicando por tipo de combustible:
+- los litros previstos para [AAAA] (en litros, no en pesos);
+- una justificación breve si la cantidad varía de forma relevante respecto del consumo proyectado;
+- los datos presupuestales, si los conocen.
+
+Les pedimos también revisar el listado de flota y señalar los vehículos mal asignados o que ya no corresponden a la unidad. Esas observaciones se registran aparte.
+
+Plazo de respuesta: [día, fecha y hora].
+Se adjunta: [planilla oficial, listado de flota e instructivo de CONVE].
+
+Ante cualquier duda, respondan a este correo.
+
+Saludos cordiales,
+[Nombre y cargo]
+[Unidad]

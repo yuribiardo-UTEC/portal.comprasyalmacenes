@@ -1,8 +1,8 @@
 # Memoria operativa · Ejercicio 2027
 
-**Recopilación realizada en noviembre de 2026** · Síntesis pública (versión 1.1, diciembre de 2026)
+**Recopilación realizada en noviembre de 2026** · Síntesis pública (versión 1.2, diciembre de 2026)
 
-> Esta síntesis no incluye expedientes, cantidades, importes, códigos de unidad, nombres ni datos de vehículos. Los antecedentes completos se conservan en la carpeta interna de la unidad.
+> Esta síntesis no incluye expedientes, cantidades, importes, códigos de unidad, nombres ni datos de vehículos. Los antecedentes completos se conservan en la carpeta interna de la unidad. Los criterios de este ejercicio no son reglas permanentes.
 
 ## Cómo se organizó
 
@@ -13,7 +13,7 @@
 ## Metodología
 
 - Cada dato se registró en una planilla de control con su fuente, fecha y criterio.
-- Las cantidades informadas por las unidades se incorporaron sin modificarlas.
+- Se respetaron las previsiones recibidas de las unidades, salvo conversiones de unidades de medida y tratamientos acordados y documentados.
 - Las respuestas llegaron en formatos distintos: planillas (.xlsx y .ods), texto en el cuerpo de un correo y estimaciones de la Gerencia para algunos servicios.
 
 ## Dificultades
@@ -35,7 +35,7 @@
 - Totales recalculados y comparados entre la planilla de control y la planilla oficial.
 - Fórmulas de importe revisadas fila por fila; se corrigieron las que tomaban el precio de otra fila y se dejó constancia.
 - Revisión de posibles dobles conteos y de las unidades de medida.
-- Observaciones de flota registradas aparte, sin modificar las cantidades.
+- Observaciones de flota registradas aparte; no se cambiaron cantidades sin validación y respaldo.
 
 ## Qué mejorar para el próximo ejercicio
 
