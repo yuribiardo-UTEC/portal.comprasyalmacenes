@@ -20,7 +20,7 @@
         <a class="top__name" href="index.html">Portal de Compras y Almacenes</a>
         <span class="top__sub">Mantenimiento · División Limpieza y Gestión de Residuos</span>
       </div>
-      <span class="top__tag">Portal de uso interno</span>
+      <span class="top__tag"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="4" y="3" width="16" height="18" rx="2"/><circle cx="12" cy="10" r="3"/><path d="M7.5 17.5c1-2.2 2.6-3.2 4.5-3.2s3.5 1 4.5 3.2"/></svg>Portal de uso interno</span>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu"><span class="nav-toggle__bars" aria-hidden="true"></span>Menú</button>
     </div>
   </header>
@@ -38,46 +38,51 @@
     <main id="contenido" tabindex="-1">
       <div class="wrap wrap--home">
 
-                  <header class="home-intro">
-            <h1>Portal de Compras y Almacenes</h1>
-            <p class="lead">Procedimientos, modelos, documentación y seguimiento de compras para el mantenimiento de la División Limpieza.</p>
-            <form class="search search--home" id="home-search" role="search" autocomplete="off" hidden>
-              <label for="home-search-input" class="sr-only">Buscar en el portal</label>
-              <svg class="search__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
-              <input id="home-search-input" type="search" placeholder="Buscar procedimientos, modelos, anexos…" aria-controls="home-search-results">
-              <ul class="search-results" id="home-search-results" hidden aria-live="polite"></ul>
-            </form>
-          </header>
+        <header class="home-intro">
+          <h1>Bienvenido/a al Portal de Compras y Almacenes</h1>
+          <p class="lead">Herramienta de uso interno que centraliza procedimientos, modelos, documentación y seguimiento de compras y suministros para el mantenimiento de la División Limpieza.</p>
+          <form class="search search--home" id="home-search" role="search" autocomplete="off" hidden>
+            <label for="home-search-input" class="sr-only">Buscar en el portal</label>
+            <svg class="search__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
+            <input id="home-search-input" type="search" placeholder="Buscar en el portal (procedimientos, modelos, anexos, etc.)" aria-controls="home-search-results">
+            <ul class="search-results" id="home-search-results" hidden aria-live="polite"></ul>
+          </form>
+        </header>
 
-
-        
+        <aside class="internal-note" aria-labelledby="uso-interno">
+          <h2 id="uso-interno"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="4" y="3" width="16" height="18" rx="2"/><circle cx="12" cy="10" r="3"/><path d="M7.5 17.5c1-2.2 2.6-3.2 4.5-3.2s3.5 1 4.5 3.2"/></svg>Portal de uso interno</h2>
+          <div class="internal-note__body">
+            <p>Herramienta de apoyo para el equipo de Compras, Mantenimiento y Almacenes de la División Limpieza. Parte de su contenido es de naturaleza pública; se recomienda no difundirlo fuera de la Administración salvo que corresponda. Los recursos restringidos dependen de los permisos que administran sus responsables.</p>
+          </div>
+        </aside>
 
         <section class="section" aria-labelledby="accesos">
           <h2 id="accesos" class="home-h2">¿Qué necesitás hacer?</h2>
-          <ul class="tasks"><li><a class="task" href="como-empezar.html"><span class="task__icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="9" cy="20" r="1.3"/><circle cx="17" cy="20" r="1.3"/><path d="M3 4h2l2.2 11h11.3L21 7H6"/></svg></span><span class="task__text"><span class="task__title">Solicitar una compra</span><span class="task__desc">Preparar la solicitud, qué debe incluir y qué procedimiento corresponde.</span></span><svg class="task__go" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 6l6 6-6 6"/></svg></a></li><li><a class="task" href="servicios.html"><span class="task__icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14.7 6.3a4 4 0 0 0-5.2 5.2L4 17v3h3l5.5-5.5a4 4 0 0 0 5.2-5.2l-2.4 2.4-2.3-.6-.6-2.3z"/></svg></span><span class="task__text"><span class="task__title">Utilizar un servicio contratado</span><span class="task__desc">Pedir un servicio con pedido SAP, consultar su consumo y dar la conformidad.</span></span><svg class="task__go" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 6l6 6-6 6"/></svg></a></li><li><a class="task" href="seguimiento.html"><span class="task__icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 20V10M10 20V4M16 20v-7M21 20H3"/></svg></span><span class="task__text"><span class="task__title">Consultar el estado de una compra</span><span class="task__desc">Tablero de seguimiento de las solicitudes de pedido.</span></span><svg class="task__go" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 6l6 6-6 6"/></svg></a></li><li><a class="task" href="fondos-permanentes.html"><span class="task__icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="6" width="18" height="13" rx="1"/><path d="M3 10h18"/><path d="M16 14.5h2"/></svg></span><span class="task__text"><span class="task__title">Fondos permanentes</span><span class="task__desc">Sección en preparación.</span></span><svg class="task__go" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 6l6 6-6 6"/></svg></a></li><li><a class="task" href="documentos.html"><span class="task__icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 3H6v18h12V7z"/><path d="M14 3v4h4"/><path d="M9 12h6M9 16h6"/></svg></span><span class="task__text"><span class="task__title">Documentos y modelos</span><span class="task__desc">Anexos, modelos para completar y procedimientos en PDF.</span></span><svg class="task__go" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 6l6 6-6 6"/></svg></a></li><li><a class="task" href="planificacion.html"><span class="task__icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="16" rx="1"/><path d="M3 10h18M8 3v4M16 3v4"/><path d="M7 14h3M7 17h3M14 14h3"/></svg></span><span class="task__text"><span class="task__title">Planificación anual</span><span class="task__desc">Adquisiciones planificadas y previsión de combustibles.</span></span><svg class="task__go" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 6l6 6-6 6"/></svg></a></li></ul>
+          <ul class="tasks"><li><a class="task" href="como-empezar.html"><span class="task__icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="9" cy="20" r="1.3"/><circle cx="17" cy="20" r="1.3"/><path d="M3 4h2l2.2 11h11.3L21 7H6"/></svg></span><span class="task__text"><span class="task__title">Solicitar una compra</span><span class="task__desc">Inicio de solicitudes, documentación y procedimiento.</span></span><svg class="task__go" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 6l6 6-6 6"/></svg></a></li><li><a class="task" href="servicios.html"><span class="task__icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14.7 6.3a4 4 0 0 0-5.2 5.2L4 17v3h3l5.5-5.5a4 4 0 0 0 5.2-5.2l-2.4 2.4-2.3-.6-.6-2.3z"/></svg></span><span class="task__text"><span class="task__title">Utilizar un servicio</span><span class="task__desc">Servicios contratados: pedido, consumo y conformidad.</span></span><svg class="task__go" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 6l6 6-6 6"/></svg></a></li><li><a class="task" href="seguimiento.html"><span class="task__icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 20V10M10 20V4M16 20v-7M21 20H3"/></svg></span><span class="task__text"><span class="task__title">Consultar estado</span><span class="task__desc">Seguimiento de las solicitudes de compra.</span></span><svg class="task__go" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 6l6 6-6 6"/></svg></a></li><li><a class="task" href="fondos-permanentes.html"><span class="task__icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="6" width="18" height="13" rx="1"/><path d="M3 10h18"/><path d="M16 14.5h2"/></svg></span><span class="task__text"><span class="task__title">Fondos permanentes</span><span class="task__desc">Sección en preparación.</span></span><svg class="task__go" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 6l6 6-6 6"/></svg></a></li><li><a class="task" href="documentos.html"><span class="task__icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 3H6v18h12V7z"/><path d="M14 3v4h4"/><path d="M9 12h6M9 16h6"/></svg></span><span class="task__text"><span class="task__title">Documentos y modelos</span><span class="task__desc">Procedimientos, anexos y modelos para completar.</span></span><svg class="task__go" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 6l6 6-6 6"/></svg></a></li><li><a class="task" href="planificacion.html"><span class="task__icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="16" rx="1"/><path d="M3 10h18M8 3v4M16 3v4"/><path d="M7 14h3M7 17h3M14 14h3"/></svg></span><span class="task__text"><span class="task__title">Planificación anual</span><span class="task__desc">Adquisiciones planificadas, combustibles y cronogramas.</span></span><svg class="task__go" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 6l6 6-6 6"/></svg></a></li></ul>
         </section>
-
-        <aside class="internal-note" aria-labelledby="uso-interno">
-            <h2 id="uso-interno">Portal de uso interno</h2>
-            <p>Este portal es una herramienta de apoyo al trabajo interno y a la coordinación entre Compras, Mantenimiento y Almacenes de la División Limpieza y Gestión de Residuos.</p>
-            <p>Su finalidad es facilitar el acceso a procedimientos, documentación, herramientas de gestión y recursos operativos.</p>
-            <p>Si bien parte de sus contenidos es de naturaleza pública, se recomienda evitar su difusión fuera del ámbito de la Administración, salvo cuando corresponda conforme a la normativa vigente o exista autorización pertinente.</p>
-            <p>Los recursos de acceso restringido están sujetos a permisos administrados por sus responsables.</p>
-          </aside>
 
         <section class="info-band" aria-labelledby="uso-responsable">
-          <div>
-            <h2 id="uso-responsable">Uso responsable de la información</h2>
-            <p>Qué se publica en el portal, qué recursos tienen acceso restringido y cómo se protegen los datos personales.</p>
+          <div class="info-band__main">
+            <svg class="info-band__shield" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6z"/><path d="M8.8 12.2l2.2 2.2 4.2-4.4"/></svg>
+            <div>
+              <h2 id="uso-responsable">Uso responsable de la información</h2>
+              <p>La publicación y gestión de la información del portal se realiza en el marco de la normativa vigente, considerando los principios de seguridad, confidencialidad y uso adecuado de los datos.</p>
+            </div>
           </div>
-          <a class="info-band__link" href="criterios.html">Criterios de publicación, protección y acceso a la información</a>
+          <div class="info-band__doc">
+            <svg class="info-band__file" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 3H6v18h12V7z"/><path d="M14 3v4h4"/><path d="M9 12h6M9 16h6"/></svg>
+            <div>
+              <p class="info-band__link"><span>Ver:</span> <a href="documentos/criterios/Criterios_publicacion_proteccion_acceso_informacion.pdf" target="_blank" rel="noopener">Criterios de publicación, protección y acceso a la información (PDF)<span class="sr-only"> (se abre en una pestaña nueva)</span></a><svg class="ext" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 4h6v6M20 4l-9 9"/><path d="M18 14v6H4V6h6"/></svg></p>
+              <p>Alcance del portal, tipos de información, datos personales y acceso, en concordancia con la Ley N.º 18.331 y la Ley N.º 18.381. <a href="criterios.html">Resumen en el portal</a>.</p>
+            </div>
+          </div>
         </section>
-
-        <nav class="resources" aria-label="Recursos complementarios">
-          <ul><li><a href="procedimientos.html"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="4" y="3" width="16" height="18" rx="1"/><path d="M8 8h8M8 12h8M8 16h5"/></svg>Procedimientos</a></li><li><a href="guias.html"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M10 9v6l5-3z"/></svg>Tutoriales y guías</a></li><li><a href="preguntas.html"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.6V14"/><path d="M12 17.5v.01"/></svg>Preguntas frecuentes</a></li><li><a href="preguntas.html#contacto"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="1"/><path d="M3 7l9 6 9-6"/></svg>Contacto</a></li></ul>
-        </nav>
       </div>
     </main>
+
+  <nav class="resources" aria-label="Recursos complementarios">
+    <ul><li><a href="procedimientos.html"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 5.5C5 4.5 8 4.5 12 6.5c4-2 7-2 9-1V19c-2-1-5-1-9 1-4-2-7-2-9-1z"/><path d="M12 6.5V20"/></svg>Procedimientos</a></li><li><a href="guias.html"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M10 8.8v6.4l5.2-3.2z"/></svg>Tutoriales y guías</a></li><li><a href="preguntas.html"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.6V14"/><path d="M12 17.5v.01"/></svg>Preguntas frecuentes</a></li><li><a href="preguntas.html#contacto"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="5" y="3" width="15" height="18" rx="1.5"/><circle cx="12.5" cy="10" r="2.5"/><path d="M8.5 16.5c.8-1.8 2.2-2.7 4-2.7s3.2.9 4 2.7"/><path d="M3 7h3M3 12h3M3 17h3"/></svg>Contacto</a></li></ul>
+  </nav>
   </div>
 
   <footer class="foot">
