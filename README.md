@@ -1,6 +1,6 @@
 # Portal de Compras y Almacenes — V5.0
 
-Versión 5.0 preparada el 3 de diciembre de 2026 en la rama `v5.0-desarrollo`, pendiente de revisión antes de pasar a producción (`main`). Sitio en producción: https://yuribiardo-utec.github.io/portal.comprasyalmacenes/
+Publicado el 3 de diciembre de 2026 · Sitio: https://yuribiardo-utec.github.io/portal.comprasyalmacenes/
 
 Portal de uso interno de la Gerencia de Suministros y Contrataciones (Compras Mantenimiento, División Limpieza y Gestión de Residuos, Intendencia de Montevideo). Orienta solicitudes, reúne los procedimientos y da acceso a modelos, herramientas de seguimiento y material de consulta.
 
@@ -59,11 +59,11 @@ Cada archivo existe una sola vez; las páginas enlazan al mismo archivo en lugar
 | `documentos/procedimientos/` | PDF de PR-01 a PR-04, Protocolo y carpeta `prevision-combustibles/` (con README propio) |
 | `documentos/modelos/` | Modelos Word y Excel editables |
 | `documentos/planificacion-2027/` | Plan borrador y cronograma tentativo de la planificación 2027 (versiones para el portal, sin montos ni cantidades) |
-| `documentos/tutoriales/` | Un subdirectorio por tutorial (video, PDF, subtítulos, portada) |
+| `documentos/tutoriales/` | Un subdirectorio por tutorial (video, PDF, subtítulos, portada). El video de hojas de entrada SAP no se enlaza hasta contar con una versión con datos protegidos |
+| `documentos/criterios/` | Guía «Criterios de publicación, protección y acceso a la información» (PDF, versión 1.0) |
 | `CHANGELOG.md` | Historial de versiones |
 | `.nojekyll` | Indica a GitHub Pages que publique los archivos tal cual |
 
-En la raíz quedan archivos de versiones anteriores que ninguna página enlaza (`PR-0x.pdf`, `protocolo.pdf`, `RET-Servicios.docx`, `app.js`, `styles.css`, `flujograma-pr0*.png`, `logo-im.png`). No se borraron; su eliminación queda a decisión del responsable.
 
 Todos los enlaces son relativos. El sitio funciona abriendo `index.html` en la computadora y publicado en GitHub Pages (rama `main`, carpeta raíz).
 
