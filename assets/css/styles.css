@@ -798,3 +798,8 @@ details.roles > summary { cursor: pointer; font-weight: 700; color: var(--blue);
 @media (max-width: 640px) { .wrap--home > .home-intro { padding: 1.2rem 1.1rem 1.3rem; } }
 .wrap--home > .home-intro { margin-bottom: 0; }
 .wrap--home > .section { margin-top: 2.5rem; }
+/* Inicio: fondo gris claro; las tarjetas siguen blancas */
+.home main, .home .layout { background: #EEF1F5; }
+:root { --green-bg: #DCEEE3; }
+.internal-note { background: #DCE7F7; }
+.resources { background: #DDE4EE; }
