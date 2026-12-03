@@ -1,6 +1,6 @@
-# Portal de Compras y Almacenes — V4.0
+# Portal de Compras y Almacenes — V5.0
 
-Publicado el 1 de diciembre de 2026 · Sitio: https://yuribiardo-utec.github.io/portal.comprasyalmacenes/
+Versión 5.0 preparada el 3 de diciembre de 2026 en la rama `v5.0-desarrollo`, pendiente de revisión antes de pasar a producción (`main`). Sitio en producción: https://yuribiardo-utec.github.io/portal.comprasyalmacenes/
 
 Portal de uso interno de la Gerencia de Suministros y Contrataciones (Compras Mantenimiento, División Limpieza y Gestión de Residuos, Intendencia de Montevideo). Orienta solicitudes, reúne los procedimientos y da acceso a modelos, herramientas de seguimiento y material de consulta.
 
@@ -16,15 +16,24 @@ El portal tiene carácter informativo y operativo. Ante diferencias, prevalecen 
 
 ## Organización del contenido
 
-El menú agrupa las páginas según el tipo de tarea:
+El Inicio se organiza alrededor de la pregunta «¿Qué necesitás hacer?». El menú es un panel desplegable (botón «Menú» en el encabezado) con la misma estructura en todas las páginas:
 
-| Grupo | Páginas | Tipo de contenido |
+| Grupo | Acceso | Página |
 |---|---|---|
-| Inicio | `index.html` | Presentación, buscador, accesos agrupados, accesos directos, orientación rápida |
-| Procesos anuales | `planificacion.html`, `prevision-combustibles.html` | Procedimientos que se repiten cada ejercicio, con herramientas, antecedentes y lecciones |
-| Trámites de compra | `como-empezar.html`, `procedimientos.html`, `pr-01.html` a `pr-04.html`, `documentos.html` | Procedimientos vigentes (síntesis + PDF) y modelos |
-| Seguimiento | `seguimiento.html`, `servicios.html` | Herramientas en Google Sheets e ítems críticos |
-| Consulta y ayuda | `guias.html`, `preguntas.html` | Tutoriales, preguntas frecuentes y contacto |
+| Inicio | Inicio | `index.html` |
+| ¿Qué necesitás hacer? | Solicitar una compra | `como-empezar.html` |
+| | Utilizar un servicio contratado | `servicios.html` |
+| | Consultar el estado de una compra | `seguimiento.html` |
+| | Fondos permanentes (en preparación) | `fondos-permanentes.html` |
+| | Documentos y modelos | `documentos.html` |
+| | Planificación anual | `planificacion.html` (agrupa adquisiciones planificadas y previsión de combustibles) |
+| | Previsión de combustibles | `prevision-combustibles.html` |
+| Recursos | Procedimientos PR-01 a PR-04 | `procedimientos.html`, `pr-01.html` a `pr-04.html` |
+| | Guías y tutoriales | `guias.html` |
+| | Preguntas frecuentes y contacto | `preguntas.html` |
+| | Criterios de publicación y acceso | `criterios.html` |
+
+Hay un único buscador por página: en Inicio, el buscador principal; en las demás páginas, dentro del menú.
 
 Categorías de conocimiento que usa el portal (para ubicar contenido nuevo):
 
@@ -43,8 +52,8 @@ Cada archivo existe una sola vez; las páginas enlazan al mismo archivo en lugar
 | Archivo o carpeta | Contenido |
 |---|---|
 | `*.html` (raíz) | Páginas del portal. Las direcciones se mantienen entre versiones |
-| `assets/css/styles.css` | Estilos (sin dependencias externas). El bloque «V4.0» al final contiene la navegación agrupada, el Inicio y los índices de página |
-| `assets/js/app.js` | Versión (`CONFIG`), menú en celular y buscador (`SEARCH_INDEX`). El buscador funciona en todo formulario `form.search` |
+| `assets/css/styles.css` | Estilos (sin dependencias externas). Los bloques «V4.0» y «V5.0» al final contienen la navegación, el Inicio por tareas y el menú desplegable |
+| `assets/js/app.js` | Versión (`CONFIG`), menú desplegable, buscador (`SEARCH_INDEX`, funciona en todo formulario `form.search`) y redirección de anclas del Inicio anterior |
 | `assets/js/prevision.js` | Flujograma ampliable, modelos y lista de verificación de Previsión de combustibles |
 | `assets/img/` | Logotipo y flujogramas (tomados de los PDF de los procedimientos) |
 | `documentos/procedimientos/` | PDF de PR-01 a PR-04, Protocolo y carpeta `prevision-combustibles/` (con README propio) |
@@ -60,7 +69,7 @@ Todos los enlaces son relativos. El sitio funciona abriendo `index.html` en la c
 
 ## Estructura común de cada página
 
-Cada página repite el mismo esqueleto: encabezado, menú lateral (`<aside class="side">`), contenido (`<main>`) y pie. Dentro del contenido:
+Cada página repite el mismo esqueleto: encabezado (con la identificación «Portal de uso interno» y el botón «Menú»), panel de menú (`<aside class="side" id="menu">`), contenido (`<main>`) y pie con el enlace a los criterios de publicación. Dentro del contenido:
 
 1. Ruta de navegación (salvo Inicio).
 2. Encabezado de página: tema, título, texto breve.
@@ -74,7 +83,9 @@ Cada página repite el mismo esqueleto: encabezado, menú lateral (`<aside class
 - **Documentos protegidos:** los PDF, Word, Excel, modelos e instructivos se reemplazan solo por versiones aprobadas, con el mismo nombre. Si cambia el contenido, actualizar la ficha HTML.
 - **Menú:** está repetido en cada página; si se cambia, cambiarlo en todas (es el bloque `<nav class="side-nav">`).
 - **Versión:** cambiar `CONFIG.version` en `assets/js/app.js` y el texto de respaldo `V4.0` en las páginas; registrar el cambio en `CHANGELOG.md`.
-- **Seguridad:** no subir datos personales, correos internos, información presupuestal reservada ni planillas con datos reales. Lo subido queda en el historial aunque luego se borre.
+- **Publicación y acceso:** antes de subir un archivo, clasificarlo según `criterios.html`: publicación abierta, acceso restringido (solo se enlaza; queda en Google Drive o en el sistema institucional) o evaluación previa (no se sube sin revisión y autorización).
+- **Seguridad:** no subir datos personales, correos internos, información presupuestal reservada, números reales de SAP, identificación de vehículos ni planillas con datos reales. Revisar metadatos (autor, comentarios) de Word, Excel y PDF. Lo subido queda en el historial aunque luego se borre.
+- **Límite de la plataforma:** GitHub Pages publica el sitio en internet sin control de acceso. La leyenda «uso interno» orienta, pero no protege: la protección está en los permisos de cada recurso restringido.
 
 ## Agregar un procedimiento
 
@@ -101,10 +112,10 @@ Cada página repite el mismo esqueleto: encabezado, menú lateral (`<aside class
 ## Previsión de combustibles
 
 - Página: `prevision-combustibles.html`. Archivos y README propio en `documentos/procedimientos/prevision-combustibles/`.
-- Desde V4.0 la página se edita directamente (incluye el menú agrupado y el índice «En esta página»).
+- Desde V4.0 la página se edita directamente (incluye el menú y el índice «En esta página»). Desde V5.0 depende de «Planificación anual» en la ruta de navegación.
 - La lista de verificación guarda solo el estado de las casillas en el navegador, separado por ejercicio (`localStorage`, claves `pc-checklist-AAAA` y `pc-checklist-year`).
 - No subir planillas con datos reales de un ejercicio ni la versión interna de la guía.
 
-## Cambios de V4.0 (resumen)
+## Cambios de V5.0 (resumen)
 
-Reorganización de la presentación y la navegación, sin cambios en procedimientos, documentos, modelos, herramientas ni enlaces externos. Detalle en `CHANGELOG.md`.
+Inicio por tareas («¿Qué necesitás hacer?»), menú desplegable, buscador único, identificación como portal de uso interno, página de criterios de publicación y acceso, sección de fondos permanentes en preparación y planificación anual agrupada. Sin cambios en procedimientos, documentos, modelos, herramientas ni direcciones existentes. Detalle en `CHANGELOG.md`.

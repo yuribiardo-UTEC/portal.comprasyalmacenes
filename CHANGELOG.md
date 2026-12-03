@@ -1,5 +1,20 @@
 # Historial de versiones
 
+## V5.0 · 3 de diciembre de 2026 (en revisión, rama `v5.0-desarrollo`)
+
+Rediseño de la presentación y la navegación para el trabajo diario. Sin cambios en procedimientos, PDF, modelos, plantillas, tutoriales, herramientas, enlaces a Google Sheets ni direcciones de páginas (verificado por SHA-256 e inventario de enlaces).
+
+- Inicio organizado en «¿Qué necesitás hacer?» con seis accesos: solicitar una compra, utilizar un servicio contratado, consultar el estado de una compra, fondos permanentes, documentos y modelos, y planificación anual.
+- Procedimientos, tutoriales, preguntas frecuentes y contacto pasan a recursos complementarios al pie del Inicio.
+- El menú lateral pasa a un panel desplegable (botón «Menú») en todas las páginas. Se cierra con Escape o con un clic fuera.
+- Un único buscador por página.
+- Encabezado con la identificación «Portal de uso interno» y nota institucional en el Inicio. Pie con versión resumida y enlace a «Criterios de publicación, protección y acceso a la información».
+- Páginas nuevas: `criterios.html` (finalidad, tipos de información, límites de la plataforma, marco normativo; documento completo pendiente de validación) y `fondos-permanentes.html` (en preparación, sin procedimiento).
+- «Planificación anual» agrupa las adquisiciones planificadas 2027 y la previsión de combustibles.
+- «Servicios contratados» suma accesos a PR-03, al tutorial de hojas de entrada y al control de ejecución.
+- «Cómo trabajamos juntos» pasa del Inicio a «Cómo empezar una solicitud». Se retiran del Inicio los accesos directos sugeridos y la tabla «¿Por dónde empiezo?» (sus destinos siguen accesibles en uno o dos clics).
+- Compatibilidad: los enlaces antiguos `index.html#juntos`, `#por-donde` y `#sobre` redirigen a su nueva ubicación.
+
 ## V4.0 · actualización del 1 de diciembre de 2026
 
 - Planificación anual de adquisiciones 2027: sección «Plan borrador y cronograma» con el Plan de Adquisiciones 2027 · Mantenimiento de Flota (Word) y el Cronograma tentativo de centralizadas planificadas 2027 (PDF), en `documentos/planificacion-2027/`. Versiones para el portal: sin el monto de la base 2026, sin la cantidad estimada de pastillas de freno y sin la mención a licencias.
