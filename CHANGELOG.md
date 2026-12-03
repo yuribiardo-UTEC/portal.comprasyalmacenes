@@ -1,6 +1,6 @@
 # Historial de versiones
 
-## V5.0 · 3 de diciembre de 2026 (en revisión, rama `v5.0-desarrollo`)
+## V5.0 · 3 de diciembre de 2026
 
 Rediseño de la presentación y la navegación para el trabajo diario. Sin cambios en procedimientos, PDF, modelos, plantillas, tutoriales, herramientas, enlaces a Google Sheets ni direcciones de páginas (verificado por SHA-256 e inventario de enlaces).
 
@@ -13,6 +13,9 @@ Rediseño de la presentación y la navegación para el trabajo diario. Sin cambi
 - «Planificación anual» agrupa las adquisiciones planificadas 2027 y la previsión de combustibles.
 - «Servicios contratados» suma accesos a PR-03, al tutorial de hojas de entrada y al control de ejecución.
 - «Cómo trabajamos juntos» pasa del Inicio a «Cómo empezar una solicitud». Se retiran del Inicio los accesos directos sugeridos y la tabla «¿Por dónde empiezo?» (sus destinos siguen accesibles en uno o dos clics).
+- Guía «Criterios de publicación, protección y acceso a la información», versión 1.0 (PDF), publicada en `documentos/criterios/` y enlazada desde `criterios.html`.
+- Tutorial de hojas de entrada SAP: la guía PDF se reemplazó por una versión con los datos de ejemplo protegidos (números de pedido, hojas, documentos y servicio, identificación de vehículos e importes). El video se retiró del portal hasta contar con una versión protegida; el archivo se conserva sin enlace.
+- Se retiraron de la raíz los archivos de versiones anteriores que ninguna página enlazaba (`PR-01.pdf`, `PR-02.pdf`, `PR-03.pdf`, `protocolo.pdf`, `RET-Servicios.docx`, `app.js`, `styles.css`, `flujograma-pr0*.png`, `logo-im.png`). Las versiones vigentes siguen en `documentos/`.
 - Compatibilidad: los enlaces antiguos `index.html#juntos`, `#por-donde` y `#sobre` redirigen a su nueva ubicación.
 
 ## V4.0 · actualización del 1 de diciembre de 2026
