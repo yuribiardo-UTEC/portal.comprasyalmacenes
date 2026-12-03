@@ -1,5 +1,5 @@
 /* =========================================================
-   Portal de Compras y Almacenes · V4.0 · app.js
+   Portal de Compras y Almacenes · V5.0 · app.js
    JavaScript sin dependencias. El sitio se puede leer y
    navegar sin JavaScript; este archivo agrega el menú móvil
    y el buscador.
@@ -7,14 +7,15 @@
 
 /* EDITAR AQUÍ: datos generales que se muestran en todas las páginas */
 const CONFIG = {
-  version: "V4.0",
+  version: "V5.0",
   correo: "comprasyalmacenes.suministros@imm.gub.uy"
 };
 
 /* EDITAR AQUÍ: índice del buscador.
    t: título · p: página · u: enlace · k: palabras clave */
 const SEARCH_INDEX = [
-  { t: "Planificación anual de adquisiciones 2027", p: "Planificación", u: "planificacion.html", k: "planificacion anual adquisiciones 2027 historico consumos compras mantenimiento almacenes en preparacion" },
+  { t: "Planificación anual: adquisiciones planificadas y previsión de combustibles", p: "Planificación anual", u: "planificacion.html", k: "planificacion anual" },
+  { t: "Adquisiciones planificadas 2027", p: "Planificación anual", u: "planificacion.html#adquisiciones", k: "planificacion anual adquisiciones 2027 historico consumos compras mantenimiento almacenes en preparacion" },
   { t: "Plan borrador y cronograma 2027 (alta rotación, centralizadas)", p: "Planificación", u: "planificacion.html#documentos-plan", k: "plan borrador adquisiciones 2027 flota cronograma tentativo centralizadas alta rotacion repuestos consumibles" },
   { t: "Inicio", p: "Inicio", u: "index.html", k: "inicio portal mantenimiento compras trabajo conjunto" },
   { t: "¿Por dónde empiezo?", p: "Inicio", u: "index.html#por-donde", k: "empezar empiezo orientacion guia necesito" },
@@ -49,7 +50,13 @@ const SEARCH_INDEX = [
   { t: "Previsión de combustibles: descargas y kit", p: "Previsión de combustibles", u: "prevision-combustibles.html#descargas", k: "descargas kit zip guia pdf" },
   { t: "Tablero de compras V7 (Google Sheets)", p: "Seguimiento de Compras de Artículos", u: "seguimiento.html", k: "tablero v7 registro sp solped zas estado" },
   { t: "Artículos críticos: lubricantes, urea, baterías, filtros, neumáticos", p: "Seguimiento de Compras de Artículos", u: "seguimiento.html", k: "criticos prioridad lubricantes aceites hidraulicos urea baterias filtros neumaticos" },
-  { t: "Servicios críticos: recauchutaje de neumáticos e ITV", p: "Servicios contratados", u: "servicios.html", k: "criticos prioridad recauchutaje neumaticos itv inspeccion tecnica" }
+  { t: "Servicios críticos: recauchutaje de neumáticos e ITV", p: "Servicios contratados", u: "servicios.html", k: "criticos prioridad recauchutaje neumaticos itv inspeccion tecnica" },
+  { t: "Fondos permanentes (en preparación)", p: "Fondos permanentes", u: "fondos-permanentes.html", k: "fondos permanentes caja chica efectivo rendicion en preparacion" },
+  { t: "Criterios de publicación, protección y acceso a la información", p: "Uso responsable de la información", u: "criterios.html", k: "criterios publicacion proteccion acceso informacion datos personales uso interno permisos 18331 18381" },
+  { t: "Solicitar una compra", p: "¿Qué necesitás hacer?", u: "como-empezar.html", k: "solicitar compra solicitud pedido comprar" },
+  { t: "Utilizar un servicio contratado", p: "¿Qué necesitás hacer?", u: "servicios.html", k: "utilizar servicio contratado pedir servicio conformidad consumo" },
+  { t: "Consultar el estado de una compra", p: "¿Qué necesitás hacer?", u: "seguimiento.html", k: "estado compra seguimiento tablero sp solped" },
+  { t: "Cómo trabajamos juntos: roles de Mantenimiento y Compras", p: "Solicitar una compra", u: "como-empezar.html#juntos", k: "roles quien hace que mantenimiento compras trabajo conjunto" }
 ];
 
 (function () {
@@ -62,21 +69,29 @@ const SEARCH_INDEX = [
     if (v) { el.textContent = v; }
   });
 
-  /* Menú en pantallas chicas */
+  /* Compatibilidad V5.0: anclas del Inicio anterior que pasaron a otras páginas */
+  var MOVED = { "#juntos": "como-empezar.html#juntos", "#por-donde": "index.html#accesos", "#por-donde-t": "index.html#accesos", "#sobre": "criterios.html", "#atajos": "index.html#accesos" };
+  if (document.body.classList.contains("home") && MOVED[window.location.hash]) { window.location.replace(MOVED[window.location.hash]); }
+
+  /* Menú desplegable (todas las pantallas) */
   var toggle = document.querySelector(".nav-toggle");
   var side = document.getElementById("menu");
+  function setMenu(open, focusToggle) {
+    toggle.setAttribute("aria-expanded", String(open));
+    side.classList.toggle("is-open", open);
+    if (!open && focusToggle) { toggle.focus(); }
+  }
   if (toggle && side) {
     toggle.addEventListener("click", function () {
-      var open = toggle.getAttribute("aria-expanded") === "true";
-      toggle.setAttribute("aria-expanded", String(!open));
-      side.classList.toggle("is-open", !open);
+      var open = toggle.getAttribute("aria-expanded") !== "true";
+      setMenu(open, false);
+      if (open) { var first = side.querySelector("input, a"); if (first) { first.focus(); } }
     });
     document.addEventListener("keydown", function (e) {
-      if (e.key === "Escape" && side.classList.contains("is-open")) {
-        side.classList.remove("is-open");
-        toggle.setAttribute("aria-expanded", "false");
-        toggle.focus();
-      }
+      if (e.key === "Escape" && side.classList.contains("is-open")) { setMenu(false, true); }
+    });
+    document.addEventListener("click", function (e) {
+      if (side.classList.contains("is-open") && !side.contains(e.target) && !toggle.contains(e.target)) { setMenu(false, false); }
     });
   }
 

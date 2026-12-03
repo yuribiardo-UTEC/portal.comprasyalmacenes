@@ -4,11 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Portal de Compras y Almacenes · Mantenimiento</title>
-  <meta name="description" content="Portal de uso interno (sitio de acceso público) para orientar solicitudes de compra, consultar procedimientos, descargar modelos y acceder al consumo de servicios.">
+  <meta name="description" content="Portal de uso interno de Compras y Almacenes (Mantenimiento, División Limpieza): procedimientos, modelos, seguimiento y planificación.">
   <link rel="icon" href="assets/img/logo-im.png">
   <link rel="stylesheet" href="assets/css/styles.css">
 </head>
-<body>
+<body class="home">
   <a class="skip-link" href="#contenido">Ir al contenido</a>
 
   <header class="top">
@@ -20,125 +20,62 @@
         <a class="top__name" href="index.html">Portal de Compras y Almacenes</a>
         <span class="top__sub">Mantenimiento · División Limpieza y Gestión de Residuos</span>
       </div>
-      <span class="top__tag" title="Sitio de acceso público">Uso interno · <span data-cfg="version">V4.0</span></span>
+      <span class="top__tag">Portal de uso interno</span>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu"><span class="nav-toggle__bars" aria-hidden="true"></span>Menú</button>
     </div>
   </header>
 
   <div class="layout">
     <aside class="side" id="menu" aria-label="Menú del portal">
-      <form class="search" id="search-form" role="search" autocomplete="off" hidden>
-        <label for="search-input">Buscar en el portal</label>
-        <input id="search-input" type="search" placeholder="Buscar en el portal…" aria-controls="search-results">
-        <ul class="search-results" id="search-results" hidden aria-live="polite"></ul>
-      </form>
       <nav class="side-nav" aria-label="Navegación principal">
         <ul><li><a href="index.html" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg><span>Inicio</span></a></li></ul>
-        <p class="side__label">Procesos anuales</p><ul><li><a href="planificacion.html"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="16" rx="1"/><path d="M3 10h18M8 3v4M16 3v4"/><path d="M7 14h3M7 17h3M14 14h3"/></svg><span>Planificación anual de adquisiciones 2027</span></a></li><li><a href="prevision-combustibles.html"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 21V5a1 1 0 0 1 1-1h8a1 1 0 0 1 1 1v16"/><path d="M3 21h12"/><path d="M7 8h4"/><path d="M14 9h2a2 2 0 0 1 2 2v5a1.5 1.5 0 0 0 3 0V8l-3-3"/></svg><span>Previsión de combustibles</span></a></li></ul>
-        <p class="side__label">Trámites de compra</p><ul><li><a href="como-empezar.html"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg><span>Cómo empezar una solicitud</span></a></li><li><a href="procedimientos.html"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="4" y="3" width="16" height="18" rx="1"/><path d="M8 8h8M8 12h8M8 16h5"/></svg><span>Procedimientos PR-01 a PR-04</span></a></li><li><a href="documentos.html"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 3H6v18h12V7z"/><path d="M14 3v4h4"/><path d="M12 11v6M9 14l3 3 3-3"/></svg><span>Modelos y documentos</span></a></li></ul>
-        <p class="side__label">Seguimiento</p><ul><li><a href="seguimiento.html"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>Seguimiento de Compras de Artículos</span></a></li><li><a href="servicios.html"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="16" rx="1"/><path d="M3 9h18M9 9v11M15 9v11"/></svg><span>Servicios contratados</span></a></li></ul>
-        <p class="side__label">Consulta y ayuda</p><ul><li><a href="guias.html"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="1"/><path d="M10 9.5v5l4.5-2.5z"/></svg><span>Guías y tutoriales</span></a></li><li><a href="preguntas.html"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.6V14"/><path d="M12 17.5v.01"/></svg><span>Preguntas frecuentes y contacto</span></a></li></ul>
+        <p class="side__label">¿Qué necesitás hacer?</p><ul><li><a href="como-empezar.html"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="9" cy="20" r="1.3"/><circle cx="17" cy="20" r="1.3"/><path d="M3 4h2l2.2 11h11.3L21 7H6"/></svg><span>Solicitar una compra</span></a></li><li><a href="servicios.html"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14.7 6.3a4 4 0 0 0-5.2 5.2L4 17v3h3l5.5-5.5a4 4 0 0 0 5.2-5.2l-2.4 2.4-2.3-.6-.6-2.3z"/></svg><span>Utilizar un servicio contratado</span></a></li><li><a href="seguimiento.html"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 20V10M10 20V4M16 20v-7M21 20H3"/></svg><span>Consultar el estado de una compra</span></a></li><li><a href="fondos-permanentes.html"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="6" width="18" height="13" rx="1"/><path d="M3 10h18"/><path d="M16 14.5h2"/></svg><span>Fondos permanentes</span></a></li><li><a href="documentos.html"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 3H6v18h12V7z"/><path d="M14 3v4h4"/><path d="M9 12h6M9 16h6"/></svg><span>Documentos y modelos</span></a></li><li><a href="planificacion.html"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="16" rx="1"/><path d="M3 10h18M8 3v4M16 3v4"/><path d="M7 14h3M7 17h3M14 14h3"/></svg><span>Planificación anual</span></a></li><li class="is-sub"><a href="prevision-combustibles.html"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 21V5a1 1 0 0 1 1-1h8a1 1 0 0 1 1 1v16"/><path d="M3 21h12"/><path d="M7 8h4"/><path d="M14 9h2a2 2 0 0 1 2 2v5a1.5 1.5 0 0 0 3 0V8l-3-3"/></svg><span>Previsión de combustibles</span></a></li></ul>
+        <p class="side__label">Recursos</p><ul><li><a href="procedimientos.html"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="4" y="3" width="16" height="18" rx="1"/><path d="M8 8h8M8 12h8M8 16h5"/></svg><span>Procedimientos PR-01 a PR-04</span></a></li><li><a href="guias.html"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="1"/><path d="M10 9.5v5l4.5-2.5z"/></svg><span>Guías y tutoriales</span></a></li><li><a href="preguntas.html"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.6V14"/><path d="M12 17.5v.01"/></svg><span>Preguntas frecuentes y contacto</span></a></li><li><a href="criterios.html"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg><span>Criterios de publicación y acceso</span></a></li></ul>
       </nav>
       <div class="side__note"><strong>La normativa y SAP</strong> son la referencia oficial. Este portal orienta.</div>
     </aside>
 
     <main id="contenido" tabindex="-1">
-      <div class="wrap">
+      <div class="wrap wrap--home">
 
-        <header class="page-head home-head">
-          <span class="eyebrow">Gerencia de Suministros y Contrataciones · Mantenimiento</span>
-          <h1>Portal de Compras y Almacenes</h1>
-          <p class="lead">Orientación para las compras que atienden las necesidades de Mantenimiento: procedimientos, modelos, herramientas y seguimiento, con acceso a la documentación completa.</p>
-          <form class="search search--home" id="home-search" role="search" autocomplete="off" hidden>
-            <label for="home-search-input">Buscar un procedimiento, modelo o herramienta</label>
-            <input id="home-search-input" type="search" placeholder="Ej.: anexo, PR-03, combustibles" aria-controls="home-search-results">
-            <ul class="search-results" id="home-search-results" hidden aria-live="polite"></ul>
-          </form>
-        </header>
+                  <header class="home-intro">
+            <h1>Portal de Compras y Almacenes</h1>
+            <p class="lead">Procedimientos, modelos, documentación y seguimiento de compras para el mantenimiento de la División Limpieza.</p>
+            <form class="search search--home" id="home-search" role="search" autocomplete="off" hidden>
+              <label for="home-search-input" class="sr-only">Buscar en el portal</label>
+              <svg class="search__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
+              <input id="home-search-input" type="search" placeholder="Buscar procedimientos, modelos, anexos…" aria-controls="home-search-results">
+              <ul class="search-results" id="home-search-results" hidden aria-live="polite"></ul>
+            </form>
+          </header>
+
+
+        
 
         <section class="section" aria-labelledby="accesos">
-          <h2 id="accesos">¿Qué necesitás resolver?</h2>
-          <div class="hub">
-            <div class="hub__group">
-              <h3 class="hub__h">Procesos anuales</h3>
-              <p class="hub__intro">Planificación y previsiones que se preparan una vez por ejercicio.</p>
-              <ul class="hub__list"><li><a class="hub__link" href="planificacion.html"><span class="hub__icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="16" rx="1"/><path d="M3 10h18M8 3v4M16 3v4"/><path d="M7 14h3M7 17h3M14 14h3"/></svg></span><span class="hub__text"><span class="hub__title">Planificación anual de adquisiciones 2027</span><span class="hub__desc">Basada en el histórico de consumos y adquisiciones. Proyecto pendiente de inicio.</span></span><span class="pill pill--soon">En preparación</span></a></li><li><a class="hub__link" href="prevision-combustibles.html"><span class="hub__icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 21V5a1 1 0 0 1 1-1h8a1 1 0 0 1 1 1v16"/><path d="M3 21h12"/><path d="M7 8h4"/><path d="M14 9h2a2 2 0 0 1 2 2v5a1.5 1.5 0 0 0 3 0V8l-3-3"/></svg></span><span class="hub__text"><span class="hub__title">Previsión de combustibles</span><span class="hub__desc">Procedimiento anual, flujograma, plantilla de control, memoria operativa y lista de verificación.</span></span><span class="pill">Procedimiento anual</span></a></li></ul>
-            </div>
-            <div class="hub__group">
-              <h3 class="hub__h">Trámites de compra</h3>
-              <p class="hub__intro">Cómo iniciar, qué procedimiento corresponde y qué modelos usar.</p>
-              <ul class="hub__list"><li><a class="hub__link" href="como-empezar.html"><span class="hub__icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><span class="hub__text"><span class="hub__title">Cómo empezar una solicitud</span><span class="hub__desc">Cinco pasos para preparar la solicitud y qué debe incluir.</span></span></a></li><li><a class="hub__link" href="procedimientos.html"><span class="hub__icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="4" y="3" width="16" height="18" rx="1"/><path d="M8 8h8M8 12h8M8 16h5"/></svg></span><span class="hub__text"><span class="hub__title">Procedimientos</span><span class="hub__desc">Compras descentralizadas y centralizadas, utilización de servicios y compras directas sin publicación o por excepción.</span></span><span class="pill">PR-01 a PR-04</span></a></li><li><a class="hub__link" href="documentos.html"><span class="hub__icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 3H6v18h12V7z"/><path d="M14 3v4h4"/><path d="M12 11v6M9 14l3 3 3-3"/></svg></span><span class="hub__text"><span class="hub__title">Modelos y documentos</span><span class="hub__desc">Anexos de artículos y servicios, constancia de recepción de muestras e intimación de entrega, en Word para completar.</span></span><span class="pill">Modelos Word</span></a></li></ul>
-            </div>
-            <div class="hub__group">
-              <h3 class="hub__h">Seguimiento</h3>
-              <p class="hub__intro">Estado de las solicitudes y consumo de los servicios contratados.</p>
-              <ul class="hub__list"><li><a class="hub__link" href="seguimiento.html"><span class="hub__icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><span class="hub__text"><span class="hub__title">Seguimiento de Compras de Artículos</span><span class="hub__desc">Registro compartido de las solicitudes de pedido: estado SAP, etapa y presupuesto solicitado, en Google Sheets.</span></span><span class="pill">Google Sheets</span></a></li><li><a class="hub__link" href="servicios.html"><span class="hub__icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="16" rx="1"/><path d="M3 9h18M9 9v11M15 9v11"/></svg></span><span class="hub__text"><span class="hub__title">Servicios contratados</span><span class="hub__desc">Acceso al Dashboard de Cuentas Corrientes en Google Sheets para consultar el consumo de los servicios.</span></span><span class="pill">Google Sheets</span></a></li></ul>
-            </div>
-            <div class="hub__group">
-              <h3 class="hub__h">Consulta y ayuda</h3>
-              <p class="hub__intro">Material de apoyo y respuestas a las dudas habituales.</p>
-              <ul class="hub__list"><li><a class="hub__link" href="guias.html"><span class="hub__icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="1"/><path d="M10 9.5v5l4.5-2.5z"/></svg></span><span class="hub__text"><span class="hub__title">Guías y tutoriales</span><span class="hub__desc">Tutoriales en video con guía descargable. Primero: creación y aceptación de hojas de entrada de servicios en SAP.</span></span><span class="pill">Video y PDF</span></a></li><li><a class="hub__link" href="preguntas.html"><span class="hub__icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.6V14"/><path d="M12 17.5v.01"/></svg></span><span class="hub__text"><span class="hub__title">Preguntas frecuentes y contacto</span><span class="hub__desc">Respuestas breves sobre inicio, trámite y servicios, y el correo de Compras.</span></span></a></li></ul>
-            </div>
+          <h2 id="accesos" class="home-h2">¿Qué necesitás hacer?</h2>
+          <ul class="tasks"><li><a class="task" href="como-empezar.html"><span class="task__icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="9" cy="20" r="1.3"/><circle cx="17" cy="20" r="1.3"/><path d="M3 4h2l2.2 11h11.3L21 7H6"/></svg></span><span class="task__text"><span class="task__title">Solicitar una compra</span><span class="task__desc">Preparar la solicitud, qué debe incluir y qué procedimiento corresponde.</span></span><svg class="task__go" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 6l6 6-6 6"/></svg></a></li><li><a class="task" href="servicios.html"><span class="task__icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14.7 6.3a4 4 0 0 0-5.2 5.2L4 17v3h3l5.5-5.5a4 4 0 0 0 5.2-5.2l-2.4 2.4-2.3-.6-.6-2.3z"/></svg></span><span class="task__text"><span class="task__title">Utilizar un servicio contratado</span><span class="task__desc">Pedir un servicio con pedido SAP, consultar su consumo y dar la conformidad.</span></span><svg class="task__go" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 6l6 6-6 6"/></svg></a></li><li><a class="task" href="seguimiento.html"><span class="task__icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 20V10M10 20V4M16 20v-7M21 20H3"/></svg></span><span class="task__text"><span class="task__title">Consultar el estado de una compra</span><span class="task__desc">Tablero de seguimiento de las solicitudes de pedido.</span></span><svg class="task__go" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 6l6 6-6 6"/></svg></a></li><li><a class="task" href="fondos-permanentes.html"><span class="task__icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="6" width="18" height="13" rx="1"/><path d="M3 10h18"/><path d="M16 14.5h2"/></svg></span><span class="task__text"><span class="task__title">Fondos permanentes</span><span class="task__desc">Sección en preparación.</span></span><svg class="task__go" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 6l6 6-6 6"/></svg></a></li><li><a class="task" href="documentos.html"><span class="task__icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 3H6v18h12V7z"/><path d="M14 3v4h4"/><path d="M9 12h6M9 16h6"/></svg></span><span class="task__text"><span class="task__title">Documentos y modelos</span><span class="task__desc">Anexos, modelos para completar y procedimientos en PDF.</span></span><svg class="task__go" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 6l6 6-6 6"/></svg></a></li><li><a class="task" href="planificacion.html"><span class="task__icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="16" rx="1"/><path d="M3 10h18M8 3v4M16 3v4"/><path d="M7 14h3M7 17h3M14 14h3"/></svg></span><span class="task__text"><span class="task__title">Planificación anual</span><span class="task__desc">Adquisiciones planificadas y previsión de combustibles.</span></span><svg class="task__go" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 6l6 6-6 6"/></svg></a></li></ul>
+        </section>
+
+        <aside class="internal-note" aria-labelledby="uso-interno">
+            <h2 id="uso-interno">Portal de uso interno</h2>
+            <p>Este portal es una herramienta de apoyo al trabajo interno y a la coordinación entre Compras, Mantenimiento y Almacenes de la División Limpieza y Gestión de Residuos.</p>
+            <p>Su finalidad es facilitar el acceso a procedimientos, documentación, herramientas de gestión y recursos operativos.</p>
+            <p>Si bien parte de sus contenidos es de naturaleza pública, se recomienda evitar su difusión fuera del ámbito de la Administración, salvo cuando corresponda conforme a la normativa vigente o exista autorización pertinente.</p>
+            <p>Los recursos de acceso restringido están sujetos a permisos administrados por sus responsables.</p>
+          </aside>
+
+        <section class="info-band" aria-labelledby="uso-responsable">
+          <div>
+            <h2 id="uso-responsable">Uso responsable de la información</h2>
+            <p>Qué se publica en el portal, qué recursos tienen acceso restringido y cómo se protegen los datos personales.</p>
           </div>
+          <a class="info-band__link" href="criterios.html">Criterios de publicación, protección y acceso a la información</a>
         </section>
 
-        <section class="section quick" aria-labelledby="atajos">
-          <h2 id="atajos" class="h-small">Accesos directos sugeridos</h2>
-          <ul class="quick__list"><li><a href="https://docs.google.com/spreadsheets/d/1aKJgMd9GpFEBBeF9MB3KGGfRH5NnaKqZmnQ1-L06cY0/edit?gid=1801762161#gid=1801762161" target="_blank" rel="noopener">Tablero de compras · V7<span class="sr-only"> (se abre en una pestaña nueva)</span></a></li><li><a href="https://docs.google.com/spreadsheets/d/1NAEIhjoNeMcGJzpsgU3U9vtMtz82D_B0fvaAfEnM7wE/edit" target="_blank" rel="noopener">Dashboard de Cuentas Corrientes<span class="sr-only"> (se abre en una pestaña nueva)</span></a></li><li><a href="documentos.html#modelos">Anexos de artículos y servicios</a></li><li><a href="guias.html#hoja-entrada-servicios-sap">Tutorial: hojas de entrada en SAP</a></li><li><a href="prevision-combustibles.html#checklist-sec">Lista de verificación de combustibles</a></li><li><a href="pr-04.html#montos">PR-04: criterios según el monto</a></li></ul>
-          <p class="small">Selección orientativa de recursos de uso frecuente. Las planillas de Google requieren permiso de acceso.</p>
-        </section>
-
-        <section class="section" id="por-donde" aria-labelledby="por-donde-t">
-          <h2 id="por-donde-t">¿Por dónde empiezo?</h2>
-          <div class="table-wrap">
-            <table class="stack">
-              <thead><tr><th scope="col">Si necesitás…</th><th scope="col">Dónde mirar</th></tr></thead>
-              <tbody>
-                <tr><th scope="row">Comprar un bien, repuesto, insumo o equipamiento, o contratar un servicio</th><td data-label="Dónde mirar"><a href="como-empezar.html">Cómo empezar una solicitud</a>. Compras confirma si corresponde <a href="pr-01.html">PR-01</a> o <a href="pr-02.html">PR-02</a>.</td></tr>
-                <tr><th scope="row">Usar un servicio que ya tiene pedido SAP</th><td data-label="Dónde mirar"><a href="pr-03.html">PR-03 Utilización de servicios</a> y el <a href="servicios.html">Dashboard de Cuentas Corrientes</a>.</td></tr>
-                <tr><th scope="row">Una compra que no se va a publicar</th><td data-label="Dónde mirar">Revisá antes <a href="pr-04.html">PR-04</a> y consultá a Compras.</td></tr>
-                <tr><th scope="row">Un modelo para completar</th><td data-label="Dónde mirar"><a href="documentos.html#modelos">Modelos y documentos</a>.</td></tr>
-                <tr><th scope="row">Hacer una consulta</th><td data-label="Dónde mirar"><a href="preguntas.html">Preguntas frecuentes</a> o <a href="mailto:comprasyalmacenes.suministros@imm.gub.uy">comprasyalmacenes.suministros@imm.gub.uy</a>.</td></tr>
-              </tbody>
-            </table>
-          </div>
-        </section>
-
-        <section class="section" aria-labelledby="juntos">
-          <h2 id="juntos">Cómo trabajamos juntos</h2>
-          <p class="measure">Cada compra es un trabajo en equipo. Mantenimiento sabe qué necesita; Compras sabe cómo comprarlo. Ante cualquier duda, consultá a Compras antes de empezar: es la forma más rápida de evitar devoluciones.</p>
-          <details class="roles">
-            <summary>Ver qué hace cada parte</summary>
-            <div class="grid grid--2">
-              <div class="card role role--dep">
-                <h3>Mantenimiento (dependencia solicitante)</h3>
-                <ul>
-                  <li>Explica la necesidad y define qué se compra y en qué cantidad.</li>
-                  <li>Entrega la documentación técnica: especificaciones y requisitos mínimos.</li>
-                  <li>Responde las consultas técnicas y evalúa técnicamente las ofertas.</li>
-                  <li>Acompaña la ejecución y da la conformidad técnica.</li>
-                </ul>
-              </div>
-              <div class="card role role--compras">
-                <h3>Compras (Gerencia de Suministros y Contrataciones)</h3>
-                <ul>
-                  <li>Orienta para armar la solicitud y revisa que esté completa.</li>
-                  <li>Registra en SAP, gestiona el presupuesto y publica.</li>
-                  <li>Deriva las consultas técnicas y coordina con otras unidades.</li>
-                  <li>Hace la evaluación administrativa y económica, adjudica, notifica y archiva.</li>
-                </ul>
-              </div>
-            </div>
-            <p class="small" style="margin-top:.75rem">Síntesis de las secciones «En pocas palabras» y «¿Quién hace qué?» de PR-01. En compras centralizadas interviene además la Unidad U5320 (PR-02).</p>
-          </details>
-        </section>
-
-        <section class="section" aria-labelledby="sobre">
-          <div class="note note--plain measure">
-            <span class="note__title" id="sobre">Sobre este portal</span>
-            <p>Herramienta interna de orientación de la Gerencia de Suministros y Contrataciones para el trabajo con Mantenimiento. Resume los procedimientos y da acceso a los documentos completos. Ante diferencias, prevalecen la normativa vigente, los procedimientos aprobados y las actuaciones administrativas. SAP es el registro oficial.</p>
-          </div>
-        </section>
+        <nav class="resources" aria-label="Recursos complementarios">
+          <ul><li><a href="procedimientos.html"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="4" y="3" width="16" height="18" rx="1"/><path d="M8 8h8M8 12h8M8 16h5"/></svg>Procedimientos</a></li><li><a href="guias.html"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M10 9v6l5-3z"/></svg>Tutoriales y guías</a></li><li><a href="preguntas.html"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.6V14"/><path d="M12 17.5v.01"/></svg>Preguntas frecuentes</a></li><li><a href="preguntas.html#contacto"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="1"/><path d="M3 7l9 6 9-6"/></svg>Contacto</a></li></ul>
+        </nav>
       </div>
     </main>
   </div>
@@ -149,11 +86,10 @@
       <p>División Limpieza y Gestión de Residuos</p>
       <p>Gerencia de Suministros y Contrataciones · Compras Mantenimiento</p>
     </div>
-    <div>
-      <p><strong>Portal de Compras y Almacenes · <span data-cfg="version">V4.0</span></strong></p>
-      <p>Carácter informativo y operativo. Ante diferencias, prevalecen la normativa vigente, los procedimientos aprobados y las actuaciones administrativas.</p>
-      <p>Uso interno en un sitio de acceso público: no requiere usuario ni contraseña. No publicar información reservada; el acceso a las planillas depende de los permisos de Google Drive.</p>
-      <p><a href="mailto:comprasyalmacenes.suministros@imm.gub.uy">comprasyalmacenes.suministros@imm.gub.uy</a></p>
+    <div class="foot__info">
+      <p><strong>Portal de Compras y Almacenes · <span data-cfg="version">V5.0</span></strong></p>
+      <p>Herramienta de apoyo al trabajo interno entre Compras, Mantenimiento y Almacenes. Parte de su contenido es de naturaleza pública; se recomienda no difundirlo fuera de la Administración salvo que corresponda. Los recursos de acceso restringido dependen de los permisos que administran sus responsables. Ante diferencias, prevalecen la normativa vigente, los procedimientos aprobados y las actuaciones administrativas.</p>
+      <p><a href="criterios.html">Criterios de publicación, protección y acceso a la información</a> · <a href="mailto:comprasyalmacenes.suministros@imm.gub.uy">comprasyalmacenes.suministros@imm.gub.uy</a></p>
     </div>
   </footer>
 
