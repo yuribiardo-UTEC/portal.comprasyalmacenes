@@ -691,3 +691,6 @@ details.roles > summary { cursor: pointer; font-weight: 700; color: var(--blue);
   .nav-toggle { padding: .45rem .6rem; }
   .js .nav-toggle { margin-left: .4rem; }
 }
+.home main { padding-top: 1.75rem; }
+.wrap--home > .home-intro { margin-bottom: 2rem; }
+.internal-note { padding: .9rem 1.1rem; }
