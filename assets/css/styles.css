@@ -803,3 +803,5 @@ details.roles > summary { cursor: pointer; font-weight: 700; color: var(--blue);
 :root { --green-bg: #DCEEE3; }
 .internal-note { background: #DCE7F7; }
 .resources { background: #DDE4EE; }
+.flujo-sp { margin: 0; max-width: 640px; background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 1rem; }
+.flujo-sp img { display: block; width: 100%; height: auto; }
