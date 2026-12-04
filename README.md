@@ -105,7 +105,7 @@ Cada página repite el mismo esqueleto: encabezado (con la identificación «Por
 
 ## Cambios frecuentes
 
-- **Seguimiento:** `seguimiento.html` enlaza al Registro SP (V7) en Google Sheets; el mismo enlace está en los accesos directos del Inicio.
+- **Seguimiento:** `seguimiento.html` enlaza al Registro SP V7 · Piloto en Google Sheets (desde el 4/12/2026). Para cambiar de planilla, reemplazar el enlace del botón «Abrir tablero de compras».
 - **Dashboard de servicios:** en `servicios.html` y en los accesos directos del Inicio (buscar `docs.google.com`).
 - **Accesos directos sugeridos del Inicio:** lista `quick__list` en `index.html`. Es una selección orientativa, no surge de estadísticas de uso.
 

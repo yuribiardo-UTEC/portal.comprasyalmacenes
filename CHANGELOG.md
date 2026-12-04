@@ -1,5 +1,9 @@
 # Historial de versiones
 
+## V5.0 · actualización del 4 de diciembre de 2026
+
+- Consultar el estado de una compra: el botón del tablero apunta al Registro SP V7 · Piloto y la sección se identifica como piloto. La planilla anterior deja de enlazarse desde el portal (no se modificó ni se borró).
+
 ## V5.0 · 3 de diciembre de 2026
 
 Rediseño de la presentación y la navegación para el trabajo diario. Sin cambios en procedimientos, PDF, modelos, plantillas, tutoriales, herramientas, enlaces a Google Sheets ni direcciones de páginas (verificado por SHA-256 e inventario de enlaces).
