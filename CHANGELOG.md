@@ -2,6 +2,7 @@
 
 ## V5.0 · actualización del 4 de diciembre de 2026
 
+- Seguimiento: el flujograma «Desde la SP hasta la adjudicación» reemplaza el aviso «En construcción» (PDF en `documentos/seguimiento/` e imagen en la página).
 - Consultar el estado de una compra: el botón del tablero apunta al Registro SP V7 · Piloto y la sección se identifica como piloto. La planilla anterior deja de enlazarse desde el portal (no se modificó ni se borró).
 
 ## V5.0 · 3 de diciembre de 2026
