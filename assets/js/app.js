@@ -48,7 +48,7 @@ const SEARCH_INDEX = [
   { t: "Previsión de combustibles: nuevo ejercicio, cronograma y modelos de comunicación", p: "Previsión de combustibles", u: "prevision-combustibles.html#nuevo", k: "nuevo ejercicio cronograma modelo correo recordatorio actuacion elevacion" },
   { t: "Previsión de combustibles: memoria y lecciones aprendidas", p: "Previsión de combustibles", u: "prevision-combustibles.html#memoria", k: "memoria 2027 antecedentes lecciones aprendidas historico" },
   { t: "Previsión de combustibles: descargas y kit", p: "Previsión de combustibles", u: "prevision-combustibles.html#descargas", k: "descargas kit zip guia pdf" },
-  { t: "Tablero de compras V7 (Google Sheets)", p: "Seguimiento de Compras de Artículos", u: "seguimiento.html", k: "tablero v7 registro sp solped zas estado" },
+  { t: "Tablero de compras V7 · piloto (Google Sheets)", p: "Seguimiento de Compras de Artículos", u: "seguimiento.html#registro", k: "tablero v7 piloto registro sp solped zas estado" },
   { t: "Artículos críticos: lubricantes, urea, baterías, filtros, neumáticos", p: "Seguimiento de Compras de Artículos", u: "seguimiento.html", k: "criticos prioridad lubricantes aceites hidraulicos urea baterias filtros neumaticos" },
   { t: "Servicios críticos: recauchutaje de neumáticos e ITV", p: "Servicios contratados", u: "servicios.html", k: "criticos prioridad recauchutaje neumaticos itv inspeccion tecnica" },
   { t: "Fondos permanentes (en preparación)", p: "Fondos permanentes", u: "fondos-permanentes.html", k: "fondos permanentes caja chica efectivo rendicion en preparacion" },
