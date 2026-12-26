@@ -956,3 +956,18 @@ details.roles > summary { cursor: pointer; font-weight: 700; color: var(--blue);
 .wrap--home .task { height: 100%; }
 .wrap--home .task__go { left: .8rem; }
 @media (max-width: 640px) { .wrap--home .tasks { grid-auto-rows: auto; } }
+
+/* ---------- Encabezado: isotipo IM en blanco ---------- */
+.top__logo { background: none; border-radius: 0; padding: 0; }
+.top__logo img { height: 48px; width: auto; }
+.top__sep { background: rgba(255, 255, 255, .35); margin: .8rem 0; }
+@media (max-width: 640px) {
+  .top__inner { gap: .65rem; }
+  .top__logo img { height: 34px; }
+  .top__sep, .top__id { display: block; }
+  .top__name, .top__name:hover { font-size: 1rem; line-height: 1.2; }
+  .top__sub, .top__tag { display: none; }
+  .nav-toggle { margin-left: auto; flex: none; }
+}
+@media print { .top__logo img { filter: invert(1); } }
+@media (max-width: 640px) { .top__id { flex: 1 1 auto; } }

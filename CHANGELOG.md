@@ -10,6 +10,7 @@ Primera actualización anual de topes y primera revisión con fecha a la vista. 
 - **Accesos ilustrados** en el Inicio: dibujos isométricos propios, generados con `herramientas/ilustraciones.py`.
 - **Novedades** y circuito de compra en el Inicio, con animaciones breves que respetan la opción «reducir movimiento».
 - **Verificación mensual de enlaces** (`herramientas/verificar_enlaces.py` y `.github/workflows/verificar-enlaces.yml`).
+- **Encabezado:** isotipo oficial de la IM en blanco, sin recuadro ni escudo; el nombre del portal pasa a verse también en el celular. Pendiente: archivo original y conformidad del Área Creativa de la IM.
 - Buscador: se quita una entrada duplicada (flujograma SP) y se corrige una que apuntaba a una sección inexistente.
 - Documento nuevo: montos límites 2027 del INE, en `documentos/normativa/`.
 
