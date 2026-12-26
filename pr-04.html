@@ -47,10 +47,10 @@
           <span class="eyebrow">Procedimiento PR-04</span>
           <h1>Compras directas sin publicación y compras directas por excepción</h1>
           <p class="lead">Instructivo de aplicación del artículo 33 del TOCAF para talleres, almacenes y dependencias solicitantes de compras de mantenimiento.</p>
-          <div class="tags"><span class="pill pill--navy">PR-04</span><span class="pill pill--grey">Versión 1 · octubre de 2026</span><span class="pill pill--soon">Orientativo</span></div>
+          <div class="tags"><span class="pill pill--navy">PR-04</span><span class="pill pill--grey">Versión 1.1 · diciembre de 2026</span><span class="pill pill--ok">Revisado el 23/12/2026</span><span class="pill pill--soon">Orientativo</span></div>
         </header>
 
-        <dl class="facts"><div><dt>Dependencia</dt><dd>Gerencia de Suministros y Contrataciones (Compras Mantenimiento: Buceo y Cantón 2)</dd></div><div><dt>Destinatarios</dt><dd>Talleres, almacenes y dependencias solicitantes de compras de mantenimiento</dd></div><div><dt>Carácter</dt><dd>Orientativo. Complementa PR-01 y PR-02</dd></div></dl>
+        <dl class="facts"><div><dt>Dependencia</dt><dd>Gerencia de Suministros y Contrataciones (Compras Mantenimiento: Buceo y Cantón 2)</dd></div><div><dt>Destinatarios</dt><dd>Talleres, almacenes y dependencias solicitantes de compras de mantenimiento</dd></div><div><dt>Carácter</dt><dd>Orientativo. Complementa PR-01 y PR-02</dd></div><div><dt>Última revisión</dt><dd>23 de diciembre de 2026. Montos 2027 incorporados el 26 de diciembre</dd></div></dl>
         <div class="proc-quick"><a class="btn btn--sec" href="documentos/procedimientos/PR-04_Compras_directas_sin_publicacion_y_CDE.pdf" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 4h6v6M20 4l-9 9"/><path d="M18 14v6H4V6h6"/></svg>Abrir el procedimiento completo (PDF)<span class="sr-only"> (se abre en una pestaña nueva)</span></a><span class="small">Esta página resume el procedimiento; el detalle completo está en el PDF.</span></div>
 
         <nav class="toc" aria-label="En esta página"><span class="toc__label">En esta página</span><a href="#principio">Principio general</a><a href="#dos">Sin publicación y por excepción no son lo mismo</a><a href="#montos-t">Criterios según el monto estimado</a><a href="#causales-t">Causales del art. 33, lit. D, más frecuentes en mantenimiento</a><a href="#juntos4">Cómo preparamos juntos una solicitud</a><a href="#evitar">Situaciones que conviene evitar</a><a href="#marco4">Marco normativo de referencia</a></nav>
@@ -76,7 +76,7 @@
               <h3>Compra directa sin publicación</h3>
               <p>Compra directa en la que no se publica la convocatoria. La no publicación se fundamenta según el tramo de monto estimado.</p>
               <dl>
-                <dt>Base normativa</dt><dd>TOCAF, art. 33, lit. C: compra directa por monto. Tope 2026 para Gobiernos Departamentales: $ 1.024.000.</dd>
+                <dt>Base normativa</dt><dd>TOCAF, art. 33, lit. C: compra directa por monto. Tope 2027 para Gobiernos Departamentales: $ 1.076.000.</dd>
                 <dt>Qué se fundamenta</dt><dd>Hasta el 35 % del tope, tres cotizaciones. Por encima, una fundamentación propia de la no publicación y, en el tramo más alto, un numeral del art. 33, lit. D, con documentación.</dd>
               </dl>
               <p class="small" style="margin-top:.75rem"><a href="#montos">Ver criterios según el monto</a></p>
@@ -101,15 +101,24 @@
         <section class="section" id="montos" aria-labelledby="montos-t">
           <span class="eyebrow">Sección 4 del PR-04</span>
           <h2 id="montos-t">Criterios según el monto estimado</h2>
-          <p class="section-lead">Los porcentajes se calculan sobre el tope de compra directa vigente para Gobiernos Departamentales. Los montos corresponden a 2026 y deben actualizarse cada año.</p>
+          <p class="section-lead">Los porcentajes se calculan sobre el tope de compra directa vigente para Gobiernos Departamentales. Los montos corresponden a 2027, incluyen IVA y deben actualizarse cada año.</p>
+          <div class="note note--plain topes-nota"><span class="note__title">Vigencia de los montos</span><p>Rigen <strong>del 1 de enero al 31 de diciembre de 2027</strong>. Hasta el 31 de diciembre de 2026 se aplica el tope anterior: $&nbsp;1.024.000 (35&nbsp;%: $&nbsp;358.400; 65&nbsp;%: $&nbsp;665.600). Fuente: <a href="documentos/normativa/Montos_limites_TOCAF_2027_INE.pdf" target="_blank" rel="noopener">Instituto Nacional de Estadística, montos límites 2027 (PDF)<span class="sr-only"> (se abre en una pestaña nueva)</span></a>.</p></div>
+          <!-- Tope anual: al cambiar de año, actualizar data-tope, data-anio y la tabla -->
+          <div class="tramos" id="tramos" data-tope="1076000" data-anio="2027" hidden>
+            <label for="tramo-monto">¿Qué se requiere para comprar sin publicar? <span>Escribí el monto estimado en pesos, con IVA</span></label>
+            <div class="tramos__campo"><span aria-hidden="true">$</span><input id="tramo-monto" type="text" inputmode="numeric" autocomplete="off" placeholder="Ej.: 450.000"></div>
+            <div class="tramos__escala" aria-hidden="true"><i></i><i></i><i></i><i></i><b class="tramos__marca"></b></div>
+            <div class="tramos__pies" aria-hidden="true"><span>35 %</span><span>65 %</span><span>Tope</span></div>
+            <p class="tramos__res" aria-live="polite">Se marca la fila que corresponde. El monto no se guarda ni se envía.</p>
+          </div>
           <div class="table-wrap">
             <table class="stack">
-              <thead><tr><th scope="col">Monto estimado (2026)</th><th scope="col">Procedimiento</th><th scope="col">Requisitos para no publicar</th></tr></thead>
+              <thead><tr><th scope="col">Monto estimado (2027)</th><th scope="col">Procedimiento</th><th scope="col">Requisitos para no publicar</th></tr></thead>
               <tbody>
-                <tr><th scope="row">Hasta $ 358.400 (35 %)</th><td data-label="Procedimiento">Compra directa descentralizada, sin publicar</td><td data-label="Requisitos para no publicar">Solicitar al menos tres cotizaciones y elegir la más conveniente. Las tres cotizaciones fundamentan la no publicación.</td></tr>
-                <tr><th scope="row">$ 358.401 a $ 665.600 (hasta 65 %)</th><td data-label="Procedimiento">Compra directa descentralizada, sin publicar</td><td data-label="Requisitos para no publicar">Fundamentar la no publicación. Si la situación encuadra en un numeral del art. 33, lit. D, indicarlo expresamente.</td></tr>
-                <tr><th scope="row">$ 665.601 a $ 1.024.000 (hasta 100 %)</th><td data-label="Procedimiento">Compra directa centralizada, sin publicar</td><td data-label="Requisitos para no publicar">Fundamentar con un numeral del art. 33, lit. D, acompañado de la documentación que lo respalde.</td></tr>
-                <tr><th scope="row">Más de $ 1.024.000</th><td data-label="Procedimiento">Compra directa por excepción (CDE), centralizada</td><td data-label="Requisitos para no publicar">Numeral del art. 33, lit. D, con fundamentación detallada. Se tramita con expediente físico, requiere más autorizaciones y su gestión demora más.</td></tr>
+                <tr><th scope="row">Hasta $ 376.600 (35 %)</th><td data-label="Procedimiento">Compra directa descentralizada, sin publicar</td><td data-label="Requisitos para no publicar">Solicitar al menos tres cotizaciones y elegir la más conveniente. Las tres cotizaciones fundamentan la no publicación.</td></tr>
+                <tr><th scope="row">$ 376.601 a $ 699.400 (hasta 65 %)</th><td data-label="Procedimiento">Compra directa descentralizada, sin publicar</td><td data-label="Requisitos para no publicar">Fundamentar la no publicación. Si la situación encuadra en un numeral del art. 33, lit. D, indicarlo expresamente.</td></tr>
+                <tr><th scope="row">$ 699.401 a $ 1.076.000 (hasta 100 %)</th><td data-label="Procedimiento">Compra directa centralizada, sin publicar</td><td data-label="Requisitos para no publicar">Fundamentar con un numeral del art. 33, lit. D, acompañado de la documentación que lo respalde.</td></tr>
+                <tr><th scope="row">Más de $ 1.076.000</th><td data-label="Procedimiento">Compra directa por excepción (CDE), centralizada</td><td data-label="Requisitos para no publicar">Numeral del art. 33, lit. D, con fundamentación detallada. Se tramita con expediente físico, requiere más autorizaciones y su gestión demora más.</td></tr>
               </tbody>
             </table>
           </div>
@@ -162,19 +171,19 @@
               <thead><tr><th scope="col">Norma</th><th scope="col">Contenido relevante</th></tr></thead>
               <tbody>
                 <tr><th scope="row">TOCAF, art. 33 (inciso inicial)</th><td data-label="Contenido relevante">Regla general: licitación pública u otro procedimiento competitivo. Redacción dada por la Ley N.º 20.446, art. 27.</td></tr>
-                <tr><th scope="row">TOCAF, art. 33, lit. C</th><td data-label="Contenido relevante">Compra directa por monto. Para Gobiernos Departamentales, el tope vigente en 2026 es de $ 1.024.000 (actualización anual, art. 156).</td></tr>
+                <tr><th scope="row">TOCAF, art. 33, lit. C</th><td data-label="Contenido relevante">Compra directa por monto. Para Gobiernos Departamentales, el tope vigente en 2027 es de $ 1.076.000 (actualización anual, art. 156).</td></tr>
                 <tr><th scope="row">TOCAF, art. 33, lit. D</th><td data-label="Contenido relevante">Contratación directa por excepción, cualquiera sea el monto, solo en los casos enumerados. Debe fundamentarse y ser autorizada por el ordenador primario o por quien este delegue.</td></tr>
                 <tr><th scope="row">TOCAF, art. 43</th><td data-label="Contenido relevante">Los ordenadores podrán fraccionar compras bajo su responsabilidad, con expresa constancia de su fundamento y conveniencia para el servicio.</td></tr>
-                <tr><th scope="row">TOCAF, art. 50</th><td data-label="Contenido relevante">Publicación obligatoria de la adjudicación, incluidos los mecanismos de excepción, cuando el monto supere el 20 % del tope de compra directa ($ 204.800 en 2026), dentro de los 10 días del acto.</td></tr>
+                <tr><th scope="row">TOCAF, art. 50</th><td data-label="Contenido relevante">Publicación obligatoria de la adjudicación, incluidos los mecanismos de excepción, cuando el monto supere el 20 % del tope de compra directa ($ 215.200 en 2027), dentro de los 10 días del acto.</td></tr>
               </tbody></table></div>
-            <p class="src" style="margin-top:.75rem">Referencias del PR-04: TOCAF (Decreto N.º 150/012), texto actualizado en IMPO: impo.com.uy/bases/tocaf-tcr/150-2012/33 y /50. Montos de las adquisiciones 2026: Agencia Reguladora de Compras Estatales, gub.uy/agencia-reguladora-compras-estatales. Manual de procedimientos de compra, ficha «Compra por excepción»: comprasestatales.gub.uy.</p>
+            <p class="src" style="margin-top:.75rem">Referencias del PR-04: TOCAF (Decreto N.º 150/012), texto actualizado en IMPO: impo.com.uy/bases/tocaf-tcr/150-2012/33 y /50. Montos 2027: Instituto Nacional de Estadística, «Montos Límites de las Adquisiciones Estatales, Enero – Diciembre 2027», 11 de diciembre de 2026. Manual de procedimientos de compra, ficha «Compra por excepción»: comprasestatales.gub.uy.</p>
           </div></details>
         </section>
 
         <section class="section" aria-labelledby="completo4">
           <div class="note note--plain">
             <span class="note__title" id="completo4">Documento completo</span>
-            <p>Esta ficha reproduce los criterios del PR-04 sin agregar interpretaciones. Los montos son los de 2026; antes de iniciar, confirmá los valores vigentes con Compras.</p>
+            <p>Esta ficha reproduce los criterios del PR-04 sin agregar interpretaciones. Los montos son los de 2027; antes de iniciar, confirmá los valores vigentes con Compras.</p>
             <div class="btn-row">
           <a class="btn" href="documentos/procedimientos/PR-04_Compras_directas_sin_publicacion_y_CDE.pdf" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 4h6v6M20 4l-9 9"/><path d="M18 14v6H4V6h6"/></svg>Abrir el PDF completo<span class="sr-only"> (se abre en una pestaña nueva)</span></a>
           <a class="btn btn--sec" href="documentos/procedimientos/PR-04_Compras_directas_sin_publicacion_y_CDE.pdf" download><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Descargar PDF</a>
@@ -199,12 +208,14 @@
       <p>Gerencia de Suministros y Contrataciones · Compras Mantenimiento</p>
     </div>
     <div class="foot__info">
-      <p><strong>Portal de Compras y Almacenes · <span data-cfg="version">V5.0</span></strong></p>
+      <p><strong>Portal de Compras y Almacenes · <span data-cfg="version">V5.1</span></strong></p>
       <p>Herramienta de apoyo al trabajo interno entre Compras, Mantenimiento y Almacenes. Parte de su contenido es de naturaleza pública; se recomienda no difundirlo fuera de la Administración salvo que corresponda. Los recursos de acceso restringido dependen de los permisos que administran sus responsables. Ante diferencias, prevalecen la normativa vigente, los procedimientos aprobados y las actuaciones administrativas.</p>
       <p><a href="criterios.html">Criterios de publicación, protección y acceso a la información</a> · <a href="mailto:comprasyalmacenes.suministros@imm.gub.uy">comprasyalmacenes.suministros@imm.gub.uy</a></p>
     </div>
+    <p class="foot__autor">Elaborado por Yuri Martín Biardo, 2026</p>
   </footer>
 
   <script src="assets/js/app.js"></script>
+  <script src="assets/js/tramos.js"></script>
 </body>
 </html>

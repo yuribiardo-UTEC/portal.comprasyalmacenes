@@ -1,5 +1,5 @@
 /* =========================================================
-   Portal de Compras y Almacenes · V5.0 · app.js
+   Portal de Compras y Almacenes · V5.1 · app.js
    JavaScript sin dependencias. El sitio se puede leer y
    navegar sin JavaScript; este archivo agrega el menú móvil
    y el buscador.
@@ -7,7 +7,7 @@
 
 /* EDITAR AQUÍ: datos generales que se muestran en todas las páginas */
 const CONFIG = {
-  version: "V5.0",
+  version: "V5.1",
   correo: "comprasyalmacenes.suministros@imm.gub.uy"
 };
 
@@ -18,7 +18,7 @@ const SEARCH_INDEX = [
   { t: "Adquisiciones planificadas 2027", p: "Planificación anual", u: "planificacion.html#adquisiciones", k: "planificacion anual adquisiciones 2027 historico consumos compras mantenimiento almacenes en preparacion" },
   { t: "Plan borrador y cronograma 2027 (alta rotación, centralizadas)", p: "Planificación", u: "planificacion.html#documentos-plan", k: "plan borrador adquisiciones 2027 flota cronograma tentativo centralizadas alta rotacion repuestos consumibles" },
   { t: "Inicio", p: "Inicio", u: "index.html", k: "inicio portal mantenimiento compras trabajo conjunto" },
-  { t: "¿Por dónde empiezo?", p: "Inicio", u: "index.html#por-donde", k: "empezar empiezo orientacion guia necesito" },
+  { t: "¿Por dónde empiezo?", p: "Inicio", u: "como-empezar.html", k: "empezar empiezo orientacion guia necesito" },
   { t: "Procedimientos PR-01 a PR-04", p: "Procedimientos", u: "procedimientos.html", k: "procedimientos guias circuito pr01 pr02 pr03 pr04" },
   { t: "Diferencias entre compra descentralizada y centralizada", p: "Procedimientos", u: "procedimientos.html#comparacion", k: "diferencia comparacion descentralizada centralizada u5320 escribano pliego" },
   { t: "PR-01 Compras descentralizadas", p: "Procedimientos", u: "pr-01.html", k: "pr-01 pr01 descentralizada compra solicitud publicacion tres dias u5881 informe tecnico adjudicacion" },
@@ -26,7 +26,8 @@ const SEARCH_INDEX = [
   { t: "PR-03 Utilización de servicios contratados", p: "Procedimientos", u: "pr-03.html", k: "pr-03 pr03 servicio contratado pedido sap saldo remito conformidad hoja de servicio" },
   { t: "Cómo pedir un servicio contratado", p: "PR-03", u: "pr-03.html#como-pedir", k: "pedir servicio correo jefatura unidad sim matricula urgencia" },
   { t: "PR-04 Compras directas sin publicación y por excepción", p: "Procedimientos", u: "pr-04.html", k: "pr-04 pr04 sin publicacion excepcion cde tocaf articulo 33 literal d causal desarme urgencia exclusividad" },
-  { t: "Criterios según el monto estimado", p: "PR-04", u: "pr-04.html#montos", k: "monto tope tramo cotizaciones tres 35 65 100 lit c" },
+  { t: "Criterios según el monto estimado", p: "PR-04", u: "pr-04.html#montos", k: "monto montos tope topes 2027 tramo limite cotizaciones tres 35 65 100 lit c calcular consultar" },
+  { t: "Montos límites TOCAF 2027 (INE, PDF)", p: "Modelos y documentos", u: "documentos.html#marco", k: "tocaf topes montos limites 2027 ine normativa licitacion abreviada concurso de precios" },
   { t: "Causales del art. 33, lit. D", p: "PR-04", u: "pr-04.html#causales", k: "causal numeral 7 desarme 3 exclusividad 10 urgencia 2 desierto 12 escasez" },
   { t: "Creación y aceptación de hojas de entrada de servicios en SAP", p: "Guías y tutoriales", u: "guias.html#hoja-entrada-servicios-sap", k: "tutorial guia pdf hoja de entrada servicios sap aceptacion facturacion facturar" },
   { t: "Guías y tutoriales", p: "Guías y tutoriales", u: "guias.html", k: "guias tutoriales videos instructivos capacitacion" },
@@ -48,7 +49,6 @@ const SEARCH_INDEX = [
   { t: "Previsión de combustibles: nuevo ejercicio, cronograma y modelos de comunicación", p: "Previsión de combustibles", u: "prevision-combustibles.html#nuevo", k: "nuevo ejercicio cronograma modelo correo recordatorio actuacion elevacion" },
   { t: "Previsión de combustibles: memoria y lecciones aprendidas", p: "Previsión de combustibles", u: "prevision-combustibles.html#memoria", k: "memoria 2027 antecedentes lecciones aprendidas historico" },
   { t: "Previsión de combustibles: descargas y kit", p: "Previsión de combustibles", u: "prevision-combustibles.html#descargas", k: "descargas kit zip guia pdf" },
-  { t: "Flujograma: desde la SP hasta la adjudicación (PDF)", p: "Seguimiento de Compras de Artículos", u: "seguimiento.html#flujograma", k: "flujograma flujo sp adjudicacion retenida grabada sap solped zas pasos" },
   { t: "Flujograma: desde la SP hasta la adjudicación (PDF)", p: "Seguimiento de Compras de Artículos", u: "seguimiento.html#flujograma", k: "flujograma flujo sp adjudicacion retenida grabada sap solped zas pasos" },
   { t: "Tablero de compras V7 · piloto (Google Sheets)", p: "Seguimiento de Compras de Artículos", u: "seguimiento.html#registro", k: "tablero v7 piloto registro sp solped zas estado" },
   { t: "Artículos críticos: lubricantes, urea, baterías, filtros, neumáticos", p: "Seguimiento de Compras de Artículos", u: "seguimiento.html", k: "criticos prioridad lubricantes aceites hidraulicos urea baterias filtros neumaticos" },

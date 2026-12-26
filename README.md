@@ -103,6 +103,20 @@ Cada página repite el mismo esqueleto: encabezado (con la identificación «Por
 3. Agregar una entrada en `SEARCH_INDEX` con `u: "guias.html#<id>"`.
 4. Antes de publicar, comprobar que no se vean nombres, correos, usuarios ni otros datos internos.
 
+## Actualización anual de topes (diciembre)
+
+1. Descargar los montos límites del INE y guardarlos en `documentos/normativa/`.
+2. En `pr-04.html`: cambiar `data-tope` y `data-anio` de `#tramos`, la nota de vigencia, la tabla de tramos (35 %, 65 % y 100 %) y el 20 % del art. 50.
+3. Actualizar el PDF del PR-04, la tarjeta de `documentos.html` y las novedades del Inicio.
+
+## Revisión de procedimientos
+
+Al revisar un PR, cambiar la fecha en su ficha (`pr-0N.html`, etiqueta y «Última revisión») y en `documentos.html`.
+
+## Verificación de enlaces
+
+Corre sola el día 1 de cada mes y en cada publicación. A mano: `python3 herramientas/verificar_enlaces.py`.
+
 ## Cambios frecuentes
 
 - **Seguimiento:** `seguimiento.html` enlaza al Registro SP V7 · Piloto en Google Sheets (desde el 4/12/2026). Para cambiar de planilla, reemplazar el enlace del botón «Abrir tablero de compras».

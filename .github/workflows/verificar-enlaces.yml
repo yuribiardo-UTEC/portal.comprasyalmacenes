@@ -1,0 +1,17 @@
+name: Verificar enlaces
+# Solo lee el sitio. Si encuentra un enlace roto, la ejecución falla
+# y GitHub avisa por correo según la configuración de la cuenta.
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "0 11 1 * *"   # día 1 de cada mes, 08:00 en Montevideo
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  enlaces:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 herramientas/verificar_enlaces.py

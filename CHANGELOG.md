@@ -1,5 +1,18 @@
 # Historial de versiones
 
+## HITO · V5.1 · 26 de diciembre de 2026
+
+Primera actualización anual de topes y primera revisión con fecha a la vista. Detalle y referencias en `HITOS.md`.
+
+- **Topes TOCAF 2027:** PR-04 (página y PDF) pasa de $ 1.024.000 a $ 1.076.000. Tramos: $ 376.600 (35 %), $ 699.400 (65 %) y $ 215.200 (20 %, art. 50). Fuente: INE, 11/12/2026. El PDF pasa a versión 1.1; no cambian los criterios.
+- **Consulta de tramo** en PR-04: se escribe el monto y se marca la fila que corresponde. No guarda ni envía datos.
+- **Fecha de revisión** en PR-01 a PR-04 (23/12/2026) y autoría al final del pie.
+- **Accesos ilustrados** en el Inicio: dibujos isométricos propios, generados con `herramientas/ilustraciones.py`.
+- **Novedades** y circuito de compra en el Inicio, con animaciones breves que respetan la opción «reducir movimiento».
+- **Verificación mensual de enlaces** (`herramientas/verificar_enlaces.py` y `.github/workflows/verificar-enlaces.yml`).
+- Buscador: se quita una entrada duplicada (flujograma SP) y se corrige una que apuntaba a una sección inexistente.
+- Documento nuevo: montos límites 2027 del INE, en `documentos/normativa/`.
+
 ## V5.0 · actualización del 4 de diciembre de 2026
 
 - Seguimiento: el flujograma «Desde la SP hasta la adjudicación» reemplaza el aviso «En construcción» (PDF en `documentos/seguimiento/` e imagen en la página).
