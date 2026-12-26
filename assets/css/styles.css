@@ -971,3 +971,23 @@ details.roles > summary { cursor: pointer; font-weight: 700; color: var(--blue);
 }
 @media print { .top__logo img { filter: invert(1); } }
 @media (max-width: 640px) { .top__id { flex: 1 1 auto; } }
+
+/* Inicio · animación de la nota de uso interno: tres áreas conectadas que oscilan */
+.equipo-anim { margin: 1rem 0 0; }
+.equipo-anim svg { display: block; width: 100%; max-width: 340px; height: auto; margin: 0 auto; overflow: visible; }
+.equipo-anim__link { fill: none; stroke: #1F4C8F; stroke-width: 2; stroke-dasharray: 6 6; opacity: .55; animation: equipo-flujo 1.2s linear infinite; }
+.equipo-anim__pulse { fill: #0046EA; filter: drop-shadow(0 0 4px rgba(0, 70, 234, .55)); }
+.equipo-anim__node { transform-box: fill-box; transform-origin: 50% 0; animation: equipo-oscila 2.8s ease-in-out infinite; }
+.equipo-anim__node.n2 { animation-delay: -.93s; }
+.equipo-anim__node.n3 { animation-delay: -1.86s; }
+.equipo-anim__node > circle { fill: #fff; stroke: var(--navy); stroke-width: 2; filter: drop-shadow(0 3px 5px rgba(27, 42, 74, .18)); animation: equipo-brillo 2.8s ease-in-out infinite; animation-delay: inherit; }
+.equipo-anim__node g path, .equipo-anim__node g circle { fill: none; stroke: var(--navy); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.equipo-anim__node text { font: 700 12px/1 Arial, Helvetica, sans-serif; fill: var(--navy); text-anchor: middle; }
+@keyframes equipo-oscila { 0%, 100% { transform: translateY(-5px) rotate(-4deg); } 50% { transform: translateY(5px) rotate(4deg); } }
+@keyframes equipo-brillo { 0%, 100% { stroke: var(--navy); } 50% { stroke: #0046EA; } }
+@keyframes equipo-flujo { to { stroke-dashoffset: -12; } }
+@media (prefers-reduced-motion: reduce) {
+  .equipo-anim__link, .equipo-anim__node, .equipo-anim__node > circle { animation: none; }
+  .equipo-anim__pulse { display: none; }
+}
+@media print { .equipo-anim { display: none; } }
