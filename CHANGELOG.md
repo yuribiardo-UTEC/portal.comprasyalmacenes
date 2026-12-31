@@ -1,5 +1,9 @@
 # Historial de versiones
 
+## Actualización del 31 de diciembre de 2026
+
+- Modelos y documentos: «Planilla descargable para realizar los Estudios Técnicos» (`documentos/modelos/EstudioTecnico_Plantilla.xlsx`), plantilla vacía para diez posiciones.
+
 ## HITO · V5.1 · 26 de diciembre de 2026
 
 Primera actualización anual de topes y primera revisión con fecha a la vista. Detalle y referencias en `HITOS.md`.

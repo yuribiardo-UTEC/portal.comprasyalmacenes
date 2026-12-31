@@ -49,6 +49,7 @@ const SEARCH_INDEX = [
   { t: "Previsión de combustibles: nuevo ejercicio, cronograma y modelos de comunicación", p: "Previsión de combustibles", u: "prevision-combustibles.html#nuevo", k: "nuevo ejercicio cronograma modelo correo recordatorio actuacion elevacion" },
   { t: "Previsión de combustibles: memoria y lecciones aprendidas", p: "Previsión de combustibles", u: "prevision-combustibles.html#memoria", k: "memoria 2027 antecedentes lecciones aprendidas historico" },
   { t: "Previsión de combustibles: descargas y kit", p: "Previsión de combustibles", u: "prevision-combustibles.html#descargas", k: "descargas kit zip guia pdf" },
+  { t: "Planilla descargable para realizar los Estudios Técnicos", p: "Modelos y documentos", u: "documentos.html#modelos", k: "estudio tecnico planilla excel comparar ofertas proveedor precio conformidad mantenimiento de oferta modelo" },
   { t: "Flujograma: desde la SP hasta la adjudicación (PDF)", p: "Seguimiento de Compras de Artículos", u: "seguimiento.html#flujograma", k: "flujograma flujo sp adjudicacion retenida grabada sap solped zas pasos" },
   { t: "Tablero de compras V7 · piloto (Google Sheets)", p: "Seguimiento de Compras de Artículos", u: "seguimiento.html#registro", k: "tablero v7 piloto registro sp solped zas estado" },
   { t: "Artículos críticos: lubricantes, urea, baterías, filtros, neumáticos", p: "Seguimiento de Compras de Artículos", u: "seguimiento.html", k: "criticos prioridad lubricantes aceites hidraulicos urea baterias filtros neumaticos" },
